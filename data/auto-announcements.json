@@ -1,4 +1,15 @@
 {
  "note": "官方來源自動擷取的公告（scripts/check-sources.py 產生）。抓錯就把該筆刪掉。",
- "items": []
+ "items": [
+  {
+   "id": "ad4e5ae012",
+   "event_id": "luermen-fireworks-2027",
+   "time": "2026-12-14T16:30+08:00",
+   "level": "info",
+   "text": "依照歷年活動慣例，煙火施放通常安排在元宵節當日；若元宵節非週末，則提前至元宵節前一個週六舉辦。2027年元宵節恰逢星期六，因此推估活動日期為2月20日，而廟方日前公告2/20訂房已滿的資訊也驗證此預估。但詳細活動資訊仍以正統鹿耳門聖母廟官方公告為準。",
+   "auto": true,
+   "source": "2026 年花火迎春節目時間與管制說明（PHOTOEXP 攝影探索）",
+   "url": "https://photoexp.com.tw/topics/4166/luermen/"
+  }
+ ]
 }
