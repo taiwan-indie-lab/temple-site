@@ -36,7 +36,10 @@ for r in rows:
     elif r["county"] and not r["addr"].startswith(r["county"][:2]) and r["county"][:2].replace("台","臺") not in r["addr"][:4].replace("台","臺"):
         issues["地址與行政區不一致"].append(r)
     seen[(r["name"], re.sub(r"\s", "", r["addr"]))].append(r)
-    m = re.match(r"^(..[縣市])(.{1,3}?[鄉鎮市區])", r["addr"].replace("台", "臺"))
+    # 直轄市底下只有「區」：先找「區」，不然「平鎮區、前鎮區、新市區、左鎮區」會被切成「平鎮、前鎮…」
+    a = r["addr"].replace("台", "臺")
+    m = (re.match(r"^(..市)(.{1,3}?區)", a) if a[:3] in ("臺北市", "新北市", "桃園市", "臺中市", "臺南市", "高雄市") else None) \
+        or re.match(r"^(..[縣市])(.{1,3}?[鄉鎮市區])", a)
     dist = m.group(2) if m else ""
     out_rows.append([r["id"], r["name"], r["god"], r["county"], dist, r["addr"], r["rel"], r["reg"], r["phone"],
                      round(lng, 5) if lng else None, round(lat, 5) if lat else None])
