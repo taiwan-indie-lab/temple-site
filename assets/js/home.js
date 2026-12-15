@@ -97,13 +97,24 @@
     const real = rows.filter(ev => !ev.demo), demos = rows.filter(ev => ev.demo);
     rows = real.concat(demos);
     let pre = "";
+    // 這段時間有的官方民俗慶典（觀光署＋本站查證），篩選沒有活動時也有東西可看
+    const govIn = (a, b) => {
+      const d = window.OfficialFest && OfficialFest.cached();
+      const xs = d ? d.items.filter(x => x.s < b && x.e >= a) : [];
+      return xs.length ? `<br>🎉 官方民俗慶典：${xs.slice(0, 6).map(x => `<b>${T.esc(x.name.replace(/^\d{4}\s*/, ""))}</b>（${T.esc(x.city || "")}）`).join("、")}
+        <a href="calendar.html#gov-fest">看日期 ›</a>` : "";
+    };
     if (cur === "weekend") {
       const fs = window.Festivals ? Festivals.upcoming(10).filter(f => f.date >= ws && f.date < we) : [];
       pre = `<div class="card muted">📅 ${satLocal.getMonth() + 1}/${satLocal.getDate()}（六）～ ${new Date(satLocal.getTime() + 864e5).getMonth() + 1}/${new Date(satLocal.getTime() + 864e5).getDate()}（日）
         ${fs.length ? `<br>🎂 這個週末有：${fs.map(f => `<b>${T.esc(f.name)}</b>`).join("、")}` : ""}
+        ${govIn(ws, we)}
         ${rows.length ? "" : "<br>這個週末還沒有收錄的廟會活動。"}</div>`;
+    } else if (cur === "live" && !rows.length) {
+      const now = T.now(), g = govIn(now, new Date(now.getTime() + 1));
+      if (g) pre = `<div class="card muted">目前沒有進行中的廟會活動。${g}</div>`;
     }
-    listEl.innerHTML = pre + (rows.length ? real.map(card).join("") + (demos.length ? `<div class="card muted demo-sep">🧪 <b>以下是範例活動，不是真的</b>：用來示範活動頁長什麼樣子，廟名、地址、時間都是虛構的，請不要前往。</div>` + demos.map(card).join("") : "") : cur === "weekend" ? "" : (q ? `<div class="card muted">「${T.esc(q)}」沒有廟會活動，下方是<b>全台寺廟</b>的搜尋結果 ↓</div>` : `<div class="card">目前沒有符合的活動。</div>`));
+    listEl.innerHTML = pre + (rows.length ? real.map(card).join("") + (demos.length ? `<div class="card muted demo-sep">🧪 <b>以下是範例活動，不是真的</b>：用來示範活動頁長什麼樣子，廟名、地址、時間都是虛構的，請不要前往。</div>` + demos.map(card).join("") : "") : cur === "weekend" ? "" : (q ? `<div class="card muted">「${T.esc(q)}」沒有廟會活動，下方是<b>全台寺廟</b>的搜尋結果 ↓</div>` : (cur === "live" && pre ? "" : `<div class="card">目前沒有符合的活動。</div>`)));
     listEl.querySelectorAll("[data-fly]").forEach(b => b.addEventListener("click", e => {
       e.preventDefault();
       const ev = events.find(x => x.id === b.dataset.fly);
