@@ -89,7 +89,7 @@
 
     <div class="lightbox" id="lightbox" hidden><button aria-label="關閉">✕</button><img alt=""><p></p></div>`;
 
-  document.getElementById("footer").innerHTML = `<p>${T.esc(ev.credit || "")}</p><p>本頁不收集任何個人資料。</p>`;
+  document.getElementById("footer").innerHTML = `<p>${T.esc(ev.credit || "")}</p><p>本頁不收集任何個人資料（<a href="privacy.html">隱私權政策</a>）。</p>`;
 
   document.getElementById("btn-share").onclick = async () => {
     const text = `${ev.title} 成果回顧｜${ev.temple.name}`;

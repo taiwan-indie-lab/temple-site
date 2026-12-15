@@ -100,5 +100,7 @@
     if (t) { t.onchange = () => { markers.forEach(m => (m.getElement().style.display = t.checked ? "" : "none")); if (map.__lblRun) map.__lblRun(); };
       const c = document.getElementById("gf-count"); if (c) c.textContent = `(${markers.length})`; }
   }
-  window.OfficialFest = { load, render, range };
+  // 已經載入過就直接給（首頁篩選是同步畫的）；還沒載入回傳 null
+  const cached = () => cache;
+  window.OfficialFest = { load, render, range, cached };
 })();
