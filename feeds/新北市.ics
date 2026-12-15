@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:新北市廟會遶境（廟會通）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:banqiao-xuejing-2026@temple-site
+DTSTAMP:20261215T173507Z
+DTSTART:20261227T003000Z
+DTEND:20261227T043000Z
+SUMMARY:板橋薛敬堂 五年薛千歲南巡鑑醮圓滿回駕 浮洲迎
+ 王遶境
+DESCRIPTION:板橋薛敬堂五年一科，薛千歲南巡祖廟鑑醮圓滿
+ 回駕，在浮洲一帶迎王遶境。早上 8 點半在板城路紅壇
+ 鳴炮啟程，經德雲宮、浮洲福德宮、庭天宮、太上府、
+ 浮洲火車站、慈天宮、聖天宮，繞回紅壇。陣頭超過 50 
+ 個，有官將首、金龍、鬥牛陣、神將，麥寮拱範宮媽祖
+ 和馬鳴山鎮安宮也會隨行。時間和路線來自民間整理的
+ 廟會時刻表，以廟方公告為準。\n\n即時位置、交管、公
+ 告：https://taiwan-indie-lab.github.io/temple-site/event.html?id=banqiao
+ -xuejing-2026\n\n預定行程：\n12/27 08:30 薛敬堂紅壇 鳴炮啟程
+ \n12/27 08:55 板橋德雲宮\n12/27 09:15 浮洲福德宮（境主廟）\
+ n12/27 10:00 板橋庭天宮\n12/27 10:20 板橋太上府\n12/27 10:50 浮
+ 洲火車站\n12/27 11:20 板橋慈天宮\n12/27 11:50 板橋聖天宮\n12
+ /27 12:30 回紅壇 薛敬堂
+LOCATION:新北市板橋區板城路89之3號（紅壇，H.S煌舜汽車修
+ 護外側）
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=banqiao-xu
+ ejing-2026
+STATUS:CONFIRMED
+GEO:24.9993;121.4505
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:板橋薛敬堂 五年薛千歲南巡鑑醮圓滿回駕 浮洲
+ 迎王遶境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

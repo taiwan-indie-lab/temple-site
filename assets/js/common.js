@@ -454,6 +454,12 @@
             text: `在「${a.name}」駐駕／休息中`,
             sub: `下一個行程「${b.name}」${relDays(new Date(tb)) > 0 ? shortDate(new Date(tb)) + " " : ""}${timeText(new Date(tb))} 開始` };
         }
+        // 下一站跟這站在同一個地方（午餐休息後「續行」）：神轎停在這裡，不要說成「途中」
+        if (distM(ll(a), ll(b)) < 30) {
+          return { idx: i, nextIdx: i + 1, pct, lngLat: ll(a), bearing: 0, atStop: true, moving: false,
+            text: `在「${a.name.replace(/（.*?）$/, "")}」${a.type === "rest" ? "休息中" : "停駕中"}`,
+            sub: `預計 ${timeText(new Date(tb))} 再出發（約 ${mins >= 60 ? Math.floor(mins / 60) + " 小時 " : ""}${mins % 60} 分鐘後）` };
+        }
         const dwell = Math.min(20 * 60000, (tb - ta) * 0.3);
         const leg = (legs && legs[i]) || [ll(a), ll(b)];
         const f = t - ta < dwell ? 0 : (t - ta - dwell) / (tb - ta - dwell);
