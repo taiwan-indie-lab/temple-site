@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:luermen-fireworks-2027@temple-site
-DTSTAMP:20261214T083009Z
+DTSTAMP:20261215T173507Z
 DTSTART:20270220T114500Z
 DTEND:20270220T140000Z
 SUMMARY:正統鹿耳門聖母廟 2027 元宵「花火迎春」高空煙火
@@ -31,6 +31,149 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:正統鹿耳門聖母廟 2027 元宵「花火迎春」高空煙
  火
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beitou-zhoumei-sanwang-2026@temple-site
+DTSTAMP:20261215T173507Z
+DTSTART:20261220T050000Z
+DTEND:20261220T083000Z
+SUMMARY:北投洲美三王宮 古公三王聖誕暨新廟安座 10 週年
+ 遶境
+DESCRIPTION:北投洲美三王宮年例遶境，今年也是新廟安座 10
+  週年。下午 1 點從廟口起馬，繞洲美、立賢、石牌承德
+ 路一帶，約 4 點半回宮。陣頭有廣東獅、金龍陣、麻豆
+ 鼓、官將首、電音三太子、神將團，還有約 10 台法拉利
+ 前導。時間和路線來自民間整理的廟會時刻表，以廟方
+ 公告為準。\n\n即時位置、交管、公告：https://taiwan-indie-l
+ ab.github.io/temple-site/event.html?id=beitou-zhoumei-sanwang-2026\n\n預
+ 定行程：\n12/20 13:00 洲美三王宮 起馬\n12/20 13:10 洲美屈原
+ 宮\n12/20 13:35 洲美福德宮（土地公廟）\n12/20 14:15 洲美街
+ ・立賢路口（焚化廠旁）\n12/20 15:00 承德路七段・石牌路
+ 口\n12/20 15:50 承德路六段・福國路口\n12/20 16:15 承平路・
+ 福美路口\n12/20 16:30 回宮 洲美三王宮
+LOCATION:臺北市北投區福美路199號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=beitou-zho
+ umei-sanwang-2026
+STATUS:CONFIRMED
+GEO:25.1002;121.50562
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:北投洲美三王宮 古公三王聖誕暨新廟安座 10 週
+ 年遶境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zhongli-renhai-2026@temple-site
+DTSTAMP:20261215T173507Z
+DTSTART:20261220T060000Z
+DTEND:20261220T093000Z
+SUMMARY:中壢仁海宮 天上聖母南巡進香回駕遶境
+DESCRIPTION:中壢仁海宮媽祖南巡進香回來，下午約 2 點在中
+ 壢高中校門下馬，經中正路、中壢火車站、中平路、新
+ 生路、元化路，繞回延平路仁海宮。中央飯店前和銀河
+ 廣場各有約 30 分鐘的「躦轎底」，可以排隊鑽轎腳祈福
+ 。時間和路線來自民間整理的廟會時刻表，以廟方公告
+ 為準。\n\n即時位置、交管、公告：https://taiwan-indie-lab.git
+ hub.io/temple-site/event.html?id=zhongli-renhai-2026\n\n預定行程：\n1
+ 2/20 14:00 中壢高中校門 下馬出發\n12/20 14:20 新明路・中正
+ 路口\n12/20 14:35 明德南路・義民路口\n12/20 15:05 中壢火車
+ 站\n12/20 15:15 中平路聯合香案（中央飯店前）\n12/20 16:00 
+ 大同路・新生路口（興南里、中壢慈惠堂香案）\n12/20 16:
+ 20 元化路 銀河廣場\n12/20 17:05 慈惠三街・環北路口\n12/20 
+ 17:30 回宮 中壢仁海宮
+LOCATION:桃園市中壢區延平路198號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=zhongli-re
+ nhai-2026
+STATUS:CONFIRMED
+GEO:24.96252;121.22783
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:中壢仁海宮 天上聖母南巡進香回駕遶境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:banqiao-xuejing-2026@temple-site
+DTSTAMP:20261215T173507Z
+DTSTART:20261227T003000Z
+DTEND:20261227T043000Z
+SUMMARY:板橋薛敬堂 五年薛千歲南巡鑑醮圓滿回駕 浮洲迎
+ 王遶境
+DESCRIPTION:板橋薛敬堂五年一科，薛千歲南巡祖廟鑑醮圓滿
+ 回駕，在浮洲一帶迎王遶境。早上 8 點半在板城路紅壇
+ 鳴炮啟程，經德雲宮、浮洲福德宮、庭天宮、太上府、
+ 浮洲火車站、慈天宮、聖天宮，繞回紅壇。陣頭超過 50 
+ 個，有官將首、金龍、鬥牛陣、神將，麥寮拱範宮媽祖
+ 和馬鳴山鎮安宮也會隨行。時間和路線來自民間整理的
+ 廟會時刻表，以廟方公告為準。\n\n即時位置、交管、公
+ 告：https://taiwan-indie-lab.github.io/temple-site/event.html?id=banqiao
+ -xuejing-2026\n\n預定行程：\n12/27 08:30 薛敬堂紅壇 鳴炮啟程
+ \n12/27 08:55 板橋德雲宮\n12/27 09:15 浮洲福德宮（境主廟）\
+ n12/27 10:00 板橋庭天宮\n12/27 10:20 板橋太上府\n12/27 10:50 浮
+ 洲火車站\n12/27 11:20 板橋慈天宮\n12/27 11:50 板橋聖天宮\n12
+ /27 12:30 回紅壇 薛敬堂
+LOCATION:新北市板橋區板城路89之3號（紅壇，H.S煌舜汽車修
+ 護外側）
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=banqiao-xu
+ ejing-2026
+STATUS:CONFIRMED
+GEO:24.9993;121.4505
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:板橋薛敬堂 五年薛千歲南巡鑑醮圓滿回駕 浮洲
+ 迎王遶境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pingtung-cifeng-290-2026@temple-site
+DTSTAMP:20261215T173507Z
+DTSTART:20261225T000000Z
+DTEND:20261227T093000Z
+SUMMARY:屏東慈鳳宮 建廟 290 周年 阿猴媽祖平安遶境大典
+DESCRIPTION:屏東慈鳳宮阿猴媽祖和聖帝祖連續三天巡行屏東
+ 市區，每天早上 8 點從中山路慈鳳宮出發、晚上回駕。
+ 第一天走楠樹腳、豐榮、和興、廣興、縣府、崇蘭、潭
+ 墘；第二天走林仔內、六塊厝、永安、台糖、光華、橋
+ 南、大武營、大埔；第三天走都城隍廟、大埔、檳榔腳
+ 、溝仔尾、頭崙埔，最後經聖帝廟入廟安座。廟方說這
+ 次不開放友宮贊境，沿線可以設香案迎駕。\n\n即時位置
+ 、交管、公告：https://taiwan-indie-lab.github.io/temple-site/event.
+ html?id=pingtung-cifeng-290-2026\n\n預定行程：\n12/25 08:00 慈鳳宮
+  起駕（第一天）\n12/25 08:30 屏東萬年殿\n12/25 09:15 楠樹腳
+ 扶風宮\n12/25 09:50 豐榮里青雲宮\n12/25 13:30 廣興里廣興宮\
+ n12/25 14:30 八仙府聖何殿\n12/25 14:50 屏東縣政府\n12/25 15:30 
+ 屏東慈惠堂\n12/25 16:30 崇蘭昌黎殿\n12/25 17:30 環保公園（
+ 晚餐）\n12/25 19:00 潭墘三元宮\n12/25 20:00 慈鳳宮 回駕（第
+ 一天）\n12/26 08:00 慈鳳宮 起駕（第二天）\n12/26 08:40 林仔
+ 內萬豐殿\n12/26 09:10 六塊厝長安宮\n12/26 09:40 林仔內永安
+ 殿\n12/26 10:40 永安里鎮隆宮\n12/26 12:00 台糖一街（午餐休
+ 息）\n12/26 13:30 台糖一街 續行\n12/26 14:00 光華東隆宮\n12/2
+ 6 14:40 民和福德祠\n12/26 15:20 屏東玉皇宮\n12/26 15:45 屏東
+ 萬福宮\n12/26 16:20 屏東南方代天府\n12/26 16:45 屏南巧聖殿\
+ n12/26 17:20 屏東市明鳳宮\n12/26 17:40 光明街忠烈祠後方（
+ 晚餐）\n12/26 18:30 光明街 續行\n12/26 19:00 昌賢堂\n12/26 19:4
+ 0 牛車掛代天宮\n12/26 20:15 慈鳳宮 回駕（第二天）\n12/27 0
+ 8:00 慈鳳宮 起駕（第三天）\n12/27 08:20 屏東都城隍廟\n12/2
+ 7 09:00 大埔清白救世壇\n12/27 09:30 大埔義濟宮\n12/27 09:50 
+ 大埔東石徐府廟\n12/27 10:10 大埔北極殿\n12/27 10:50 檳榔腳
+ 福安宮\n12/27 11:20 安溪城隍宮・大埔慈正宮\n12/27 12:00 信
+ 義國小（午餐休息）\n12/27 13:30 信義國小 續行\n12/27 14:40 
+ 新溝仔尾真武宮\n12/27 15:00 舊溝仔尾紫霄帝闕玄天上帝廟
+ \n12/27 15:30 頭崙埔華山萬福宮\n12/27 16:20 楠樹腳天后宮\n12
+ /27 17:00 屏東聖帝廟\n12/27 17:30 慈鳳宮 入廟安座
+LOCATION:屏東縣屏東市中山路39號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=pingtung-c
+ ifeng-290-2026
+STATUS:CONFIRMED
+GEO:22.67096;120.4863
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:屏東慈鳳宮 建廟 290 周年 阿猴媽祖平安遶境大
+ 典
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

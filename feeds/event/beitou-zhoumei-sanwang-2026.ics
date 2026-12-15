@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:北投洲美三王宮 古公三王聖誕暨新廟安座 10 週
+ 年遶境
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:beitou-zhoumei-sanwang-2026@temple-site
+DTSTAMP:20261215T173507Z
+DTSTART:20261220T050000Z
+DTEND:20261220T083000Z
+SUMMARY:北投洲美三王宮 古公三王聖誕暨新廟安座 10 週年
+ 遶境
+DESCRIPTION:北投洲美三王宮年例遶境，今年也是新廟安座 10
+  週年。下午 1 點從廟口起馬，繞洲美、立賢、石牌承德
+ 路一帶，約 4 點半回宮。陣頭有廣東獅、金龍陣、麻豆
+ 鼓、官將首、電音三太子、神將團，還有約 10 台法拉利
+ 前導。時間和路線來自民間整理的廟會時刻表，以廟方
+ 公告為準。\n\n即時位置、交管、公告：https://taiwan-indie-l
+ ab.github.io/temple-site/event.html?id=beitou-zhoumei-sanwang-2026\n\n預
+ 定行程：\n12/20 13:00 洲美三王宮 起馬\n12/20 13:10 洲美屈原
+ 宮\n12/20 13:35 洲美福德宮（土地公廟）\n12/20 14:15 洲美街
+ ・立賢路口（焚化廠旁）\n12/20 15:00 承德路七段・石牌路
+ 口\n12/20 15:50 承德路六段・福國路口\n12/20 16:15 承平路・
+ 福美路口\n12/20 16:30 回宮 洲美三王宮
+LOCATION:臺北市北投區福美路199號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=beitou-zho
+ umei-sanwang-2026
+STATUS:CONFIRMED
+GEO:25.1002;121.50562
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:北投洲美三王宮 古公三王聖誕暨新廟安座 10 週
+ 年遶境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
