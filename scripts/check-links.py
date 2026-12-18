@@ -8,7 +8,7 @@ os.chdir(ROOT)
 # 由 JS 畫出來、HTML 原始碼裡看不到的 id：assets/js 裡寫死的 id="..." 都算
 JS = {f: open(f, encoding="utf-8").read() for f in glob.glob("assets/js/*.js")}
 JS_IDS = set(i for t in JS.values() for i in re.findall(r'\bid="([a-z][\w-]*)"', t))
-pages = sorted(glob.glob("*.html") + glob.glob("dir/*.html"))
+pages = sorted(glob.glob("*.html") + glob.glob("dir/*.html") + glob.glob("stories/*.html"))
 ids_cache = {}
 def ids_of(path):
     if path not in ids_cache:

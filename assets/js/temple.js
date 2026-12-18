@@ -36,6 +36,7 @@
 
   const name = r[F.name], hasXY = r[F.lng] != null, ll = hasXY ? [r[F.lng], r[F.lat]] : null;
   const url = T.baseUrl() + "temple.html?id=" + encodeURIComponent(id);
+  const STORIES = {"1760718":"penghu-tianhou","1770679":"mengjia-longshan","1753162":"dalongdong-baoan","1748975":"taipei-xiahai","1748245":"hsinchu-chenghuang","1764027":"sanxia-zushi","1764851":"dajia-jenn-lann","1752271":"beigang-chaotian","1757481":"yanshui-wumiao","1764324":"donggang-donglong","1749512":"checheng-fuan"}; /*STORIES*/
   document.title = `${name}｜${r[F.county] || ""}${r[F.district] || ""}｜廟會通`;
   T.addRecent({ type: "temple", id, name, sub: (r[F.county] || "") + (r[F.district] || "") });
   T.seo({
@@ -81,6 +82,7 @@
       ${r[F.religion] ? `<span class="badge">${T.esc(r[F.religion])}</span>` : ""}
       ${r.osm ? '<span class="badge osm">社群資料・政府名冊查無</span>' : `<span class="badge soon">${T.esc(r[F.registration])}</span>`}
       <p style="margin-top:10px">${T.esc(r[F.address] || "（沒有地址資料）")}</p>
+      ${STORIES[id] ? `<p><a class="btn small" href="stories/${STORIES[id]}.html">📖 讀這間廟的故事（鄉土小教室）</a></p>` : ""}
       <div class="btn-row">
         <a class="btn" href="${hasXY ? T.navUrl(r[F.lat], r[F.lng]) : mapQuery}" target="_blank" rel="noopener">🧭 導航過去</a>
         ${phone ? `<a class="btn ghost" href="tel:${T.esc(phone.replace(/[^0-9+]/g, ""))}">📞 <span class="nw">${T.esc(phone)}</span></a>` : `<a class="btn ghost" href="${mapQuery}" target="_blank" rel="noopener">🔎 Google 地圖</a>`}
