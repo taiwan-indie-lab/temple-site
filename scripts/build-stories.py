@@ -82,7 +82,7 @@ for i, s in enumerate(S):
       <p><b>{e(s["tagline"])}</b></p>
       <p class="write">班級：＿＿＿＿　座號：＿＿＿　姓名：＿＿＿＿＿＿</p>
       <div class="btn-row no-print">
-        <a class="btn" href="../temple.html?id={s["id"]}">🛕 地址、導航</a>
+        {f'<a class="btn" href="../temple.html?id={s["id"]}">🛕 地址、導航</a>' if s.get("id") else '<a class="btn" href="../index.html">📍 找我附近的廟</a>'}
         <button class="btn ghost" data-say>🔊 唸給我聽</button>
         <button class="btn ghost" data-print>🖨️ 列印學習單</button>
       </div>
@@ -137,7 +137,7 @@ open("stories/index.html", "w", encoding="utf-8").write(idx)
 
 # 寺廟頁：有故事的廟顯示連結
 js = open("assets/js/temple.js", encoding="utf-8").read()
-m = json.dumps({s["id"]: s["slug"] for s in S}, ensure_ascii=False, separators=(",", ":"))
+m = json.dumps({s["id"]: s["slug"] for s in S if s.get("id")}, ensure_ascii=False, separators=(",", ":"))
 js2 = re.sub(r"const STORIES = \{.*?\}; /\*STORIES\*/", f"const STORIES = {m}; /*STORIES*/", js)
 if js2 != js: open("assets/js/temple.js", "w", encoding="utf-8").write(js2)
 print(f"{len(S)} 篇 → stories/")
