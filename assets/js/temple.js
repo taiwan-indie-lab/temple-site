@@ -36,7 +36,7 @@
 
   const name = r[F.name], hasXY = r[F.lng] != null, ll = hasXY ? [r[F.lng], r[F.lat]] : null;
   const url = T.baseUrl() + "temple.html?id=" + encodeURIComponent(id);
-  const STORIES = {"1760718":"penghu-tianhou","1770679":"mengjia-longshan","1753162":"dalongdong-baoan","1748975":"taipei-xiahai","1748245":"hsinchu-chenghuang","1764027":"sanxia-zushi","1764851":"dajia-jenn-lann","1752271":"beigang-chaotian","1757481":"yanshui-wumiao","1764324":"donggang-donglong","1749512":"checheng-fuan"}; /*STORIES*/
+  const STORIES = {"1760718":"penghu-tianhou","1770679":"mengjia-longshan","1753162":"dalongdong-baoan","1748975":"taipei-xiahai","1748245":"hsinchu-chenghuang","1764027":"sanxia-zushi","1764851":"dajia-jenn-lann","1752271":"beigang-chaotian","1757481":"yanshui-wumiao","1764324":"donggang-donglong","1749512":"checheng-fuan","1761442":"yilan-zhaoying","osm-w164663941":"hualien-qingxiu","1774819":"taitung-tianhou","1754945":"kinmen-wudao-chenghuang","1753502":"ximen-tianhou"}; /*STORIES*/
   document.title = `${name}｜${r[F.county] || ""}${r[F.district] || ""}｜廟會通`;
   T.addRecent({ type: "temple", id, name, sub: (r[F.county] || "") + (r[F.district] || "") });
   T.seo({
