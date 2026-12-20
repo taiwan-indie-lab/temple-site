@@ -144,10 +144,10 @@ img { max-width: 100%; }
   padding: 4px 8px; font-size: 14px; font-weight: 700; white-space: nowrap;
   box-shadow: 0 2px 6px rgba(0,0,0,.35); cursor: pointer;
 }
-.marker-temple.live { background: #e53935; animation: pulse 1.6s infinite; }
-.marker-temple.done { background: #8d8d8d; }
+.marker-temple.live { background: #c62828; animation: pulse 1.6s infinite; }
+.marker-temple.done { background: #6b6b6b; }
 .marker-temple.demo { background: #4a5570; animation: none; }
-.marker-temple.cancelled, .marker-temple.postponed { background: #8d8d8d; text-decoration: line-through; }
+.marker-temple.cancelled, .marker-temple.postponed { background: #6b6b6b; text-decoration: line-through; }
 .maplibregl-popup-content { font-size: 16px; line-height: 1.5; border-radius: 12px; padding: 12px 14px; }
 .maplibregl-popup-content a { font-weight: 700; }
 

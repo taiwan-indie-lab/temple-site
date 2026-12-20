@@ -69,12 +69,16 @@ auto = json.load(open(AUTO_P, encoding="utf-8")) if os.path.exists(AUTO_P) else 
 published = []
 
 KEY = re.compile(r"遶境|繞境|進香|出巡|起駕|回駕|駐駕|停駕|安座|管制|封閉|封路|改道|替代道路|禁止通行|禁行|停車|接駁|延後|延期|取消|暫停|改期|活動|祭典|廟會|陣頭")
-def relevant(line, ev):
-    """保守判斷：要有活動字眼，而且提到這場活動的廟名、地區或日期"""
+def relevant(line, ev, broad=False):
+    """保守判斷：要有活動字眼，而且提到這場活動的廟名、地區或日期。
+    broad=True：來源是整理很多場活動的網頁（民間廟會時刻表、新聞），只認廟名，
+    不然「大溪三王宮」也會被當成「洲美三王宮」、同一天的別場也會被抓進來"""
     if not (8 <= len(line) <= 200) or not KEY.search(line):
         return False
     t = ev.get("temple", {})
     core = re.sub(r"（.*?）|\(.*?\)", "", t.get("name", ""))
+    if broad:
+        return any(h and len(h) >= 3 and h in line for h in (core, core[2:]))
     hints = [core, core[-3:] if len(core) >= 3 else "", (ev.get("region") or "")[3:], ev.get("title", "")[-6:]]
     try:
         st, en = datetime.fromisoformat(ev["start"]), datetime.fromisoformat(ev["end"])
@@ -108,7 +112,8 @@ for ev in events:
             prev = set(open(cache_p, encoding="utf-8").read().split("\n")) if os.path.exists(cache_p) else set()
             fresh = [l for l in lines if key(l) not in prev]
             changed.append((label, url, fresh[:8]))
-            for l in [l for l in fresh if relevant(l, ev)][:3]:
+            broad = next((x.get("kind") for x in ev.get("sources") or [] if x.get("url") == url), "") in ("other", "news")
+            for l in [l for l in fresh if relevant(l, ev, broad)][:3]:
                 aid = hashlib.md5((ev["id"] + url + l).encode()).hexdigest()[:10]
                 if any(a["id"] == aid for a in auto["items"]): continue
                 item = {"id": aid, "event_id": ev["id"], "time": NOW.isoformat(timespec="minutes"), "level": "info",
