@@ -9,9 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zhongli-renhai-2026@temple-site
-DTSTAMP:20261219T215345Z
+DTSTAMP:20261220T103233Z
 DTSTART:20261220T060000Z
-DTEND:20261220T093000Z
+DTEND:20261220T100000Z
 SUMMARY:中壢仁海宮 天上聖母南巡進香回駕遶境
 DESCRIPTION:中壢仁海宮媽祖南巡進香回來，下午約 2 點在中
  壢高中校門下馬，經中正路、中壢火車站、中平路、新
@@ -21,11 +21,11 @@ DESCRIPTION:中壢仁海宮媽祖南巡進香回來，下午約 2 點在中
  為準。\n\n即時位置、交管、公告：https://taiwan-indie-lab.git
  hub.io/temple-site/event.html?id=zhongli-renhai-2026\n\n預定行程：\n1
  2/20 14:00 中壢高中校門 下馬出發\n12/20 14:20 新明路・中正
- 路口\n12/20 14:35 明德南路・義民路口\n12/20 15:05 中壢火車
- 站\n12/20 15:15 中平路聯合香案（中央飯店前）\n12/20 16:00 
+ 路口\n12/20 14:35 明德南路・義民路口\n12/20 15:10 中壢火車
+ 站\n12/20 15:20 中平路聯合香案（中央飯店前）\n12/20 16:10 
  大同路・新生路口（興南里、中壢慈惠堂香案）\n12/20 16:
- 20 元化路 銀河廣場\n12/20 17:05 慈惠三街・環北路口\n12/20 
- 17:30 回宮 中壢仁海宮
+ 50 元化路 銀河廣場\n12/20 17:30 慈惠三街・環北路口\n12/20 
+ 17:50 回宮 中壢仁海宮
 LOCATION:桃園市中壢區延平路198號
 URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=zhongli-re
  nhai-2026
