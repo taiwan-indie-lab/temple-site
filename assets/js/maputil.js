@@ -107,6 +107,8 @@
     const el = marker.getElement();
     el.style.zIndex = String(Math.max(1, 100 - pri));
     if (!el.title) el.title = el.dataset.full || el.textContent;
+    // 縮成小點時文字藏起來，用 role + aria-label 讓讀屏照樣念得出名稱（沒有 role 的 div 不能掛 aria-label）
+    el.setAttribute("role", "button"); el.setAttribute("aria-label", el.dataset.full || el.textContent);
     L.push({ el, pri });
     if (!map.__lblRun) {
       let raf = 0;
