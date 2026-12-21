@@ -473,3 +473,7 @@ main#app { min-height: calc(100vh - 120px); }
 .poi-far .marker-poi { font-size: 16px; opacity: .85; }
 /* 停駕點太密時縮成小點（點一下照樣看站名） */
 .marker-stop.mk-dot { width: 14px; height: 14px; border-width: 2px; padding: 0 !important; }
+/* 多天遶境：收起來的那幾天 */
+.timeline li.day-off { display: none; }
+.timeline li.day-head .day-toggle { float: right; font-size: .95rem; padding: 2px 0; }
+@media print { .timeline li.day-off { display: block; } .day-toggle { display: none; } }

@@ -67,6 +67,16 @@
   const liveBtn = liveOn ? `<a class="btn live-btn" href="${T.esc(liveUrl)}" target="_blank" rel="noopener">${st.key === "live" ? "🔴 看直播" : "📺 直播連結"}</a>` : "";
   // ---- 主內容 ----
   const multi = T.shortDate(start) !== T.shortDate(end);
+  // 多天、站很多的活動：只展開「今天」（還沒開始＝第一天；已開始＝下一站那天），其他天收起來，頁面才不會長到滑不完
+  const dayKey = x => T.ymd(x.adj).join("-");
+  const dayCount = {}; stops.forEach(x => (dayCount[dayKey(x)] = (dayCount[dayKey(x)] || 0) + 1));
+  const foldDays = multi && stops.length > 15 && Object.keys(dayCount).length > 1;
+  const focusDay = (() => {
+    if (!foldDays) return null;
+    const nowT2 = T.now(), next = stops.find(x => x.adj >= nowT2);
+    return next ? dayKey(next) : null;   // 全部結束 → 不收（null 代表全部展開）
+  })();
+  const dayOff = k => foldDays && focusDay && k !== focusDay;
   app.innerHTML = `
     ${(st.key === "done" && ev.recap && ev.recap.published) ? `<a class="card recap-banner" href="recap.html?id=${encodeURIComponent(ev.id)}${T.params.get("now") ? "&now=" + encodeURIComponent(T.params.get("now")) : ""}">
       <span style="font-size:2rem">🎉</span><span><b>活動圓滿落幕！</b><br>看照片與路線回顧 ›</span></a>` : ""}
@@ -290,9 +300,20 @@
     try { await navigator.clipboard.writeText(text + "\n" + u); T.toast("已複製這一站的連結，貼到 LINE 就好"); }
     catch (err) { window.open(T.lineShareUrl(u, text), "_blank", "noopener"); }
   });
+  // 展開／收起某一天
+  const setDay = (d, open) => {
+    document.querySelectorAll(`.timeline li[data-stop][data-day="${d}"]`).forEach(li => li.classList.toggle("day-off", !open));
+    const b = document.querySelector(`[data-day-toggle="${d}"]`);
+    if (b) { b.setAttribute("aria-expanded", open); b.textContent = open ? "▴ 收起" : `▾ 展開 ${dayCount[d]} 站`; }
+  };
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-day-toggle]"); if (!b) return;
+    e.stopPropagation(); setDay(b.dataset.dayToggle, b.getAttribute("aria-expanded") !== "true");
+  });
   // 網址帶 ?stop=N：標出那一站、捲過去、地圖飛過去
   const stop0 = Number(T.params.get("stop")) - 1;
   if (stops[stop0]) {
+    setDay(dayKey(stops[stop0]), true);
     const li = document.querySelector(`.timeline li[data-stop="${stop0}"]`);
     if (li) { li.classList.add("shared"); setTimeout(() => li.scrollIntoView({ behavior: "smooth", block: "center" }), 400); }
     map.jumpTo({ center: [stops[stop0].lng, stops[stop0].lat], zoom: 16.5 });
@@ -494,14 +515,17 @@ ${wpts.join("\n")}
     if (idx > 0 && T.ymd(stops[idx - 1].adj).join("-") === d) return "";
     const n = dayNo(s.adj) - dayNo(start) + 1;
     const today = T.ymd(T.now()).join("-") === d;
-    return `<li class="day-head${today ? " today" : ""}"><b>第 ${n} 天</b>　${T.solarText(s.adj)}${today ? "　<span class=\"badge live\">今天</span>" : ""}</li>`;
+    const off = dayOff(d);
+    return `<li class="day-head${today ? " today" : ""}" data-day="${d}"><b>第 ${n} 天</b>　${T.solarText(s.adj)}${today ? "　<span class=\"badge live\">今天</span>" : ""}${foldDays && focusDay ? `
+      <button class="link-btn day-toggle" data-day-toggle="${d}" aria-expanded="${!off}">${off ? `▾ 展開 ${dayCount[d]} 站` : "▴ 收起"}</button>` : ""}</li>`;
   }
 
   function stopItem(s, idx) {
     let cls = "";
     if (pos) { if (idx < pos.idx) cls = "passed"; else if (idx === pos.idx && pos.atStop) cls = "current"; else if (idx === pos.nextIdx) cls = "next"; }
     const TAG = V ? { start: "開場", end: "結束", rest: "中場", stop: "節目" } : { start: "起駕", end: "回駕", rest: "休息・供餐", stop: "停駕" };
-    return `<li class="${cls}" data-stop="${idx}" title="點一下在地圖上看">
+    if (dayOff(dayKey(s))) cls += " day-off";
+    return `<li class="${cls}" data-stop="${idx}" data-day="${dayKey(s)}" title="點一下在地圖上看">
       <span class="dot">${idx + 1}</span>
       <div class="time">${multi ? T.shortDate(s.adj) + " " : ""}${T.timeText(s.adj)}${delay && idx > 0 ? `<del>${T.timeText(s.orig)}</del>` : ""}</div>
       <div class="name">${T.esc(s.name)}<span class="tag">${TAG[s.type] || TAG.stop}</span></div>
