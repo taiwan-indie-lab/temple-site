@@ -246,11 +246,14 @@
     if (V && idx > 0 && s.lat === stops[0].lat && s.lng === stops[0].lng) return;   // 定點活動：同一個地點只畫一個標記
     const el = document.createElement("div");
     el.className = "marker-stop" + (s.adj < nowT && pos && idx < pos.idx ? " passed" : "");
-    el.textContent = idx + 1; el.style.zIndex = "3";   // 停駕點蓋在供餐、廁所圖示上面，號碼才不會被擋住
+    el.innerHTML = `<span class="mk-tx">${idx + 1}</span>`; el.dataset.full = `${idx + 1}. ${s.name}`;
     const mk = new maplibregl.Marker({ element: el }).setLngLat([s.lng, s.lat]).setPopup(new maplibregl.Popup({ offset: 20 }).setHTML(`
       <b>${idx + 1}. ${T.esc(s.name)}</b><br>預計 ${T.timeText(s.adj)}${multi ? "（" + T.shortDate(s.adj) + "）" : ""}<br>
       ${s.note ? T.esc(s.note) + "<br>" : ""}<a href="${T.navUrl(s.lat, s.lng)}" target="_blank" rel="noopener">🧭 開導航</a>`)).addTo(map);
     stopMarkers.push(mk);
+    // 站很多（多天遶境 40 幾站）拉遠時號碼疊成一團：重疊的縮成小點，下一站附近的、起點終點優先留號碼
+    const ref = pos && pos.nextIdx >= 0 ? pos.nextIdx : 0;
+    MapUtil.addLabel(map, mk, idx === 0 ? 1 : idx === stops.length - 1 ? 2 : Math.min(60, 3 + Math.abs(idx - ref)));
   });
   const ICON = { food: "🍱", toilet: "🚻", parking: "🅿️", firstaid: "⛑️", water: "🚰" };
   (ev.pois || []).forEach(p => {
@@ -261,7 +264,7 @@
   });
   let palMarker = null;
   if (pos && pos.lngLat) {
-    const el = document.createElement("div"); el.className = "marker-palanquin"; el.textContent = "🛕"; el.style.zIndex = "5";
+    const el = document.createElement("div"); el.className = "marker-palanquin"; el.textContent = "🛕"; el.style.zIndex = "200";
     palMarker = new maplibregl.Marker({ element: el }).setLngLat(pos.lngLat).setPopup(new maplibregl.Popup({ offset: 24 }).setHTML(`<b>神轎預估位置</b><br>${T.esc(pos.text)}`)).addTo(map);
     const btn = document.getElementById("btn-findme");
     if (btn) btn.onclick = () => {

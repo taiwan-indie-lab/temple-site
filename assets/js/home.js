@@ -92,7 +92,10 @@
     if (here) rows = rows.slice().sort((a, b) => T.distM(here, [a.temple.lng, a.temple.lat]) - T.distM(here, [b.temple.lng, b.temple.lat]));
     // 取消／延期的排到最後（還是列出來，讓人知道不用去）
     const off = ev => /^(cancelled|postponed)$/.test(T.eventStatus(ev).key);
-    rows = rows.filter(ev => !off(ev)).concat(rows.filter(off));
+    // 已結束的排在還沒開始／進行中的後面（最近結束的先），不然剛辦完的活動會一直卡在最上面
+    const done = ev => T.eventStatus(ev).key === "done";
+    rows = rows.filter(ev => !off(ev) && !done(ev))
+      .concat(here ? rows.filter(done) : rows.filter(done).reverse(), rows.filter(off));
     // 範例活動一律排在真實活動後面，前面加一行說明
     const real = rows.filter(ev => !ev.demo), demos = rows.filter(ev => ev.demo);
     rows = real.concat(demos);
