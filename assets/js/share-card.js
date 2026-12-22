@@ -44,7 +44,7 @@ window.ShareCard = (function () {
     ctx.fillStyle = "#2b2118"; ctx.font = `800 ${story ? 60 : 48}px ${FONT}`;
     ctx.fillText(T.solarText(s0) + (multi ? " ～ " + T.shortDate(e0) : ""), cx, y, inner); y += story ? 84 : 64;
     ctx.fillStyle = "#6b5a4a"; ctx.font = `500 ${story ? 46 : 38}px ${FONT}`;
-    ctx.fillText(T.lunar(s0).text + "　" + T.timeText(s0) + " 起駕", cx, y, inner); y += story ? 70 : 54;
+    ctx.fillText(T.lunar(s0).text + "　" + T.timeText(s0) + (ev.venue ? " 開始" : " 起駕"), cx, y, inner); y += story ? 70 : 54;
     const first = (ev.stops || [])[0];
     if (first && story) { ctx.fillText("📍 " + first.name, cx, y, inner); y += 70; }
     // QR
@@ -133,11 +133,11 @@ window.ShareCard = (function () {
     a.download = `${ev.id}-${story ? "story" : "card"}.png`; document.body.appendChild(a); a.click();
     setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
   }
-  async function share(ev, url) {
+  async function share(ev, url, text) {
     const b = await blob(draw(ev, url, false));
     const file = new File([b], `${ev.id}-card.png`, { type: "image/png" });
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      try { await navigator.share({ files: [file], title: ev.title, text: `${ev.title} ${url}` }); return true; } catch (e) { return e && e.name === "AbortError"; }
+      try { await navigator.share({ files: [file], title: ev.title, text: text || `${ev.title} ${url}` }); return true; } catch (e) { return e && e.name === "AbortError"; }
     }
     return false;
   }

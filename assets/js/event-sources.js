@@ -72,21 +72,7 @@
 
     // ---------- 3. 廟方臉書最新貼文（按了才載入） ----------
     if (fb && /facebook\.com\//.test(fb)) {
-      const fbox = document.createElement("section");
-      fbox.className = "card";
-      fbox.innerHTML = `<h2>📘 廟方臉書最新貼文</h2>
-        <p class="muted">直接在這裡看廟方粉專的最新貼文。按下去才會連到臉書（臉書可能會記錄瀏覽），沒按就不會。</p>
-        <button class="btn ghost" id="fb-load" style="width:100%">📘 載入廟方臉書貼文</button>
-        <div id="fb-frame"></div>`;
-      sbox.after(fbox);
-      fbox.querySelector("#fb-load").onclick = e => {
-        const w = Math.max(180, Math.min(500, Math.floor(fbox.clientWidth - 32)));
-        const src = "https://www.facebook.com/plugins/page.php?href=" + encodeURIComponent(fb) +
-          `&tabs=timeline&width=${w}&height=640&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=false`;
-        document.getElementById("fb-frame").innerHTML = `<iframe title="廟方臉書貼文" src="${src}" width="${w}" height="640" style="border:none;overflow:hidden;max-width:100%" scrolling="no" frameborder="0" allow="encrypted-media" loading="lazy"></iframe>
-          <p class="muted" style="font-size:.85rem">看不到貼文？可能是粉專設定不公開或瀏覽器擋了臉書，<a href="${T.esc(fb)}" target="_blank" rel="noopener">直接開臉書看</a>。</p>`;
-        e.target.remove();
-      };
+      sbox.after(T.fbCard(fb));
     }
   }
 })();

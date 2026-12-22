@@ -9,9 +9,11 @@ const PAGES = [
   ["index.html", "#temple-count", /間/],
   [`event.html?id=${ev.id}&now=${now}`, ".now-pos .big", /./],
   [`event.html?id=${ev.id}&mode=watch&now=${now}`, ".hero h2", /./],
+  [`event.html?id=${ev.id}&now=${now}&kit=1`, "#post-kit #kit-img", /^$/],   // 圖卡畫出來後「準備中」字樣會消失
   ["event.html?id=__nope__", "#app", /找不到/],
   ["calendar.html", ".fest-list", /./],
   ["temple.html?id=1746804", ".hero h2", /./],
+  ["temple.html?id=1752271", "#btn-fb", /粉專/],
   ["routes.html", "#app", /./],
   ["footprints.html", "#bk-save", /備份/],
   ["guide.html", "#app", /./],

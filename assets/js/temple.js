@@ -37,6 +37,7 @@
   const name = r[F.name], hasXY = r[F.lng] != null, ll = hasXY ? [r[F.lng], r[F.lat]] : null;
   const url = T.baseUrl() + "temple.html?id=" + encodeURIComponent(id);
   const STORIES = {"1760718":"penghu-tianhou","1770679":"mengjia-longshan","1753162":"dalongdong-baoan","1748975":"taipei-xiahai","1748245":"hsinchu-chenghuang","1764027":"sanxia-zushi","1764851":"dajia-jenn-lann","1752271":"beigang-chaotian","1757481":"yanshui-wumiao","1764324":"donggang-donglong","1749512":"checheng-fuan","1761442":"yilan-zhaoying","osm-w164663941":"hualien-qingxiu","1774819":"taitung-tianhou","1754945":"kinmen-wudao-chenghuang","1753502":"ximen-tianhou"}; /*STORIES*/
+  const fb = await T.templePage(id);   // 廟方自己的臉書粉專（data/temple-pages.json，人工核對過）
   document.title = `${name}｜${r[F.county] || ""}${r[F.district] || ""}｜廟會通`;
   T.addRecent({ type: "temple", id, name, sub: (r[F.county] || "") + (r[F.district] || "") });
   T.seo({
@@ -44,7 +45,7 @@
     description: `${name}（${r[F.county] || ""}${r[F.district] || ""}）${r[F.god] ? "主祀" + r[F.god] + "，" : ""}地址、電話、導航、附近的廟與神明生日。`,
     jsonld: { "@context": "https://schema.org", "@type": "PlaceOfWorship", name, url,
       address: r[F.address] ? { "@type": "PostalAddress", streetAddress: r[F.address], addressRegion: r[F.county] || undefined, addressLocality: r[F.district] || undefined, addressCountry: "TW" } : undefined,
-      telephone: r[F.phone] || undefined,
+      telephone: r[F.phone] || undefined, sameAs: fb ? [fb] : undefined,
       geo: hasXY ? { "@type": "GeoCoordinates", latitude: r[F.lat], longitude: r[F.lng] } : undefined }
   });
   document.getElementById("top-title").textContent = name;
@@ -89,6 +90,7 @@
         <a class="btn line" href="${T.lineShareUrl(url, name)}" target="_blank" rel="noopener">分享到 LINE</a>
         <button class="btn ghost" id="btn-copy">📋 複製連結</button>
       </div>
+      ${fb ? `<a class="btn fb" id="btn-fb" href="${T.esc(fb)}" target="_blank" rel="noopener">📘 看這間廟的臉書粉專</a>` : ""}
     </section>
 
     <section class="card">
@@ -118,10 +120,10 @@
         : officials.length ? "" : `<p class="muted">目前沒有這間廟的活動公告。</p>`}
       ${officials.map(f => `<p>🎉 <b>${T.esc(f.name)}</b><br><span class="muted">${T.solarText(new Date(f.start))}${T.ymd(new Date(f.start)).join() !== T.ymd(new Date(f.end)).join() ? " ～ " + T.shortDate(new Date(f.end)) : ""}・交通部觀光署公告${f.url ? `・<a href="${T.esc(f.url)}" target="_blank" rel="noopener">原始公告</a>` : ""}</span></p>`).join("")}
       <a class="btn ghost" href="for-temples.html">🙋 我是這間廟的廟方，想做活動公告頁</a>
-      ${(T.CFG.reportUrl || T.CFG.contactUrl) ? `<p style="margin-top:10px"><a href="${T.esc(T.CFG.reportUrl || T.CFG.contactUrl)}" target="_blank" rel="noopener">✏️ 這頁資料有誤？告訴我們</a>（請附上廟名：${T.esc(name)}）</p>` : ""}
+      ${(T.CFG.reportUrl || T.CFG.contactUrl) ? `<p style="margin-top:10px"><a href="${T.esc(T.CFG.reportUrl || T.CFG.contactUrl)}" target="_blank" rel="noopener">✏️ 這頁資料有誤${fb ? "" : "、或知道這間廟的臉書粉專"}？告訴我們</a>（請附上廟名：${T.esc(name)}）</p>` : ""}
     </section>
 
-    <section class="card">
+    <section class="card" id="info-card">
       <h2>📋 基本資料</h2>
       <table class="info">
         <tr><th>廟名</th><td>${T.esc(name)}</td></tr>
@@ -146,6 +148,7 @@
     ${DIR[r[F.county]] && !r.osm ? `<p style="text-align:center"><a href="dir/${DIR[r[F.county]]}.html#${encodeURIComponent(r[F.district] || "")}">📚 ${T.esc((r[F.county] || "") + (r[F.district] || ""))}的所有寺廟 ›</a></p>` : ""}`;
 
   document.getElementById("footer").innerHTML = `<p>本頁整理自公開資料，非廟方官方網頁。</p><p>本站不收集任何個人資料（<a href="privacy.html">隱私權政策</a>）。</p>${T.translateLinks(T.baseUrl() + "temple.html?id=" + encodeURIComponent(id))}`;
+  if (fb) document.getElementById("info-card").before(T.fbCard(fb));
   document.getElementById("btn-copy").onclick = async () => {
     try { await navigator.clipboard.writeText(name + "\n" + url); document.getElementById("btn-copy").textContent = "✅ 已複製"; } catch (e) {}
   };

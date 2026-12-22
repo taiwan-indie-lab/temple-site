@@ -150,6 +150,8 @@
         lat: r.lat ?? null, lng: r.lng ?? null });
       if (!S.region) S.region = (r.county || "") + (r.district || "");
       renderTemple(); renderEvent(); save();
+      // 已經核對過粉專的廟，自動帶入網址（自己填過的不蓋掉）
+      if (!S.temple.facebook.trim()) T.templePage(String(r.id)).then(fb => { if (fb && S.temple.registryId === r.id && !S.temple.facebook.trim()) { S.temple.facebook = fb; renderTemple(); save(); } });
       if (r.lat) map.flyTo({ center: [r.lng, r.lat], zoom: 15 });
     });
   }
