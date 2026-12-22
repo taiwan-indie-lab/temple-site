@@ -479,3 +479,11 @@ main#app { min-height: calc(100vh - 120px); }
 @media print { .timeline li.day-off { display: block; } .day-toggle { display: none; } }
 /* 故事頁「拜完吃什麼？」每家店的地圖連結 */
 .food-map { font-size: .9rem; white-space: nowrap; margin-left: 4px; }
+
+/* 廟方臉書粉專按鈕、📣 廟方貼文 */
+.btn.fb { background: #1b5fc1; border-color: #1b5fc1; color: #fff; width: 100%; margin-top: 10px; }
+.post-kit summary { cursor: pointer; }
+.kit-kinds { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.kit-step { font-weight: 700; margin: 16px 0 6px; }
+#kit-text { width: 100%; margin-top: 6px; font-weight: 400; }
+#kit-img img { display: block; width: 100%; max-width: 340px; margin: 0 auto; border-radius: 12px; border: 1px solid var(--line); }
