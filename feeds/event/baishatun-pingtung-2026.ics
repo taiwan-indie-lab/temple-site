@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:白沙屯拱天宮 白沙屯媽祖 屏東市天后宮入火安
+ 座贊境
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:baishatun-pingtung-2026@temple-site
+DTSTAMP:20261222T142034Z
+DTSTART:20261227T010000Z
+DTEND:20261227T043000Z
+SUMMARY:白沙屯拱天宮 白沙屯媽祖 屏東市天后宮入火安座
+ 贊境
+DESCRIPTION:屏東市天后宮重修完成，白沙屯拱天宮三媽受邀
+ 參加入火安座。12/27（日）早上 9 點從縣政府旁的自由路
+ 出發，走廣東路、公園路、民生路，中午前後到廈門街
+ 的天后宮，下午返回拱天宮。\n\n即時位置、交管、公告
+ ：https://taiwan-indie-lab.github.io/temple-site/event.html?id=baishatun-
+ pingtung-2026\n\n預定行程：\n12/27 09:00 屏東縣政府旁自由路 
+ 集合起駕\n12/27 09:30 白沙屯媽祖婆愛心慈善會\n12/27 12:00 
+ 屏東市天后宮 入火安座
+LOCATION:苗栗縣通霄鎮白東里2鄰8號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=baishatun-
+ pingtung-2026
+STATUS:CONFIRMED
+GEO:24.57133;120.70926
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:白沙屯拱天宮 白沙屯媽祖 屏東市天后宮入火安
+ 座贊境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

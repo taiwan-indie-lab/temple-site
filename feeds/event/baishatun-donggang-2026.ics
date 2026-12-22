@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:白沙屯拱天宮 白沙屯媽祖 東港贊境
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:baishatun-donggang-2026@temple-site
+DTSTAMP:20261222T142034Z
+DTSTART:20261225T030000Z
+DTEND:20261226T100000Z
+SUMMARY:白沙屯拱天宮 白沙屯媽祖 東港贊境
+DESCRIPTION:白沙屯拱天宮三媽「粉紅超跑」南下東港兩天。
+ 12/25（五）11 點在光復路一段星巴克前接駕，傍晚 6 點駐
+ 駕東隆宮；12/26（六）早上 8 點再出發，走漁港、漁會、
+ 鎮海宮、嘉蓮宮，傍晚 6 點駐駕東南宮。不用報名，可
+ 以自己跟著走；12/27（日）轉往屏東市天后宮。\n\n即時
+ 位置、交管、公告：https://taiwan-indie-lab.github.io/temple-site/
+ event.html?id=baishatun-donggang-2026\n\n預定行程：\n12/25 11:00 東
+ 港星巴克前廣場 接駕\n12/25 12:00 屏東縣王船文化館（午
+ 餐休息）\n12/25 13:30 屏東縣王船文化館 續行\n12/25 14:20 東
+ 港鎮靈宮\n12/25 15:00 東津開基共善堂\n12/25 15:20 東隆壇\n12
+ /25 16:00 東港朝隆宮\n12/25 16:40 東港福安宮\n12/25 18:00 東港
+ 東隆宮 駐駕（第一晚）\n12/26 08:00 東港東隆宮 起駕（第
+ 二天）\n12/26 09:15 漁港安檢所\n12/26 09:50 東港區漁會\n12/26
+  11:00 東福殿城隍廟\n12/26 12:00 東港鎮海宮\n12/26 13:30 鎮海
+ 宮 續行\n12/26 15:15 開基大清府嘉蓮宮\n12/26 16:00 大清府舊
+ 嘉蓮宮\n12/26 18:00 東港東南宮 駐駕（第二晚）
+LOCATION:苗栗縣通霄鎮白東里2鄰8號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=baishatun-
+ donggang-2026
+STATUS:CONFIRMED
+GEO:24.57133;120.70926
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:白沙屯拱天宮 白沙屯媽祖 東港贊境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

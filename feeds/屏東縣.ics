@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:pingtung-cifeng-290-2026@temple-site
-DTSTAMP:20261222T140845Z
+DTSTAMP:20261222T142034Z
 DTSTART:20261225T000000Z
 DTEND:20261227T093000Z
 SUMMARY:屏東慈鳳宮 建廟 290 周年 阿猴媽祖平安遶境大典
@@ -53,6 +53,105 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:屏東慈鳳宮 建廟 290 周年 阿猴媽祖平安遶境大
  典
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baishatun-donggang-2026@temple-site
+DTSTAMP:20261222T142034Z
+DTSTART:20261225T030000Z
+DTEND:20261226T100000Z
+SUMMARY:白沙屯拱天宮 白沙屯媽祖 東港贊境
+DESCRIPTION:白沙屯拱天宮三媽「粉紅超跑」南下東港兩天。
+ 12/25（五）11 點在光復路一段星巴克前接駕，傍晚 6 點駐
+ 駕東隆宮；12/26（六）早上 8 點再出發，走漁港、漁會、
+ 鎮海宮、嘉蓮宮，傍晚 6 點駐駕東南宮。不用報名，可
+ 以自己跟著走；12/27（日）轉往屏東市天后宮。\n\n即時
+ 位置、交管、公告：https://taiwan-indie-lab.github.io/temple-site/
+ event.html?id=baishatun-donggang-2026\n\n預定行程：\n12/25 11:00 東
+ 港星巴克前廣場 接駕\n12/25 12:00 屏東縣王船文化館（午
+ 餐休息）\n12/25 13:30 屏東縣王船文化館 續行\n12/25 14:20 東
+ 港鎮靈宮\n12/25 15:00 東津開基共善堂\n12/25 15:20 東隆壇\n12
+ /25 16:00 東港朝隆宮\n12/25 16:40 東港福安宮\n12/25 18:00 東港
+ 東隆宮 駐駕（第一晚）\n12/26 08:00 東港東隆宮 起駕（第
+ 二天）\n12/26 09:15 漁港安檢所\n12/26 09:50 東港區漁會\n12/26
+  11:00 東福殿城隍廟\n12/26 12:00 東港鎮海宮\n12/26 13:30 鎮海
+ 宮 續行\n12/26 15:15 開基大清府嘉蓮宮\n12/26 16:00 大清府舊
+ 嘉蓮宮\n12/26 18:00 東港東南宮 駐駕（第二晚）
+LOCATION:苗栗縣通霄鎮白東里2鄰8號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=baishatun-
+ donggang-2026
+STATUS:CONFIRMED
+GEO:24.57133;120.70926
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:白沙屯拱天宮 白沙屯媽祖 東港贊境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baishatun-pingtung-2026@temple-site
+DTSTAMP:20261222T142034Z
+DTSTART:20261227T010000Z
+DTEND:20261227T043000Z
+SUMMARY:白沙屯拱天宮 白沙屯媽祖 屏東市天后宮入火安座
+ 贊境
+DESCRIPTION:屏東市天后宮重修完成，白沙屯拱天宮三媽受邀
+ 參加入火安座。12/27（日）早上 9 點從縣政府旁的自由路
+ 出發，走廣東路、公園路、民生路，中午前後到廈門街
+ 的天后宮，下午返回拱天宮。\n\n即時位置、交管、公告
+ ：https://taiwan-indie-lab.github.io/temple-site/event.html?id=baishatun-
+ pingtung-2026\n\n預定行程：\n12/27 09:00 屏東縣政府旁自由路 
+ 集合起駕\n12/27 09:30 白沙屯媽祖婆愛心慈善會\n12/27 12:00 
+ 屏東市天后宮 入火安座
+LOCATION:苗栗縣通霄鎮白東里2鄰8號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=baishatun-
+ pingtung-2026
+STATUS:CONFIRMED
+GEO:24.57133;120.70926
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:白沙屯拱天宮 白沙屯媽祖 屏東市天后宮入火安
+ 座贊境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:xiaoliuqiu-beigang-2026@temple-site
+DTSTAMP:20261222T142034Z
+DTSTART:20261224T230000Z
+DTEND:20261227T063600Z
+SUMMARY:小琉球朝天宮 真感心作伙迓媽祖 北港媽祖・小琉
+ 球朝天宮聯合遶境
+DESCRIPTION:北港媽祖第一次到小琉球。12/25（五）小琉球朝
+ 天宮渡海接駕，海上遶境一圈後在白沙尾上岸；12/26（六
+ ）早上 7 點環島遶境一整天；12/27（日）早上再走大福、
+ 大寮、漁福，下午 2 點 36 分在碼頭送駕。\n\n即時位置、
+ 交管、公告：https://taiwan-indie-lab.github.io/temple-site/event.htm
+ l?id=xiaoliuqiu-beigang-2026\n\n預定行程：\n12/25 07:00 小琉球朝
+ 天宮 祈福誦經\n12/25 09:00 小琉球朝天宮 藝陣展演、書畫
+ 揮毫\n12/25 12:26 小琉球朝天宮 起馬，前往東港接駕\n12/25 
+ 14:00 東港海巡安檢所 接駕（不開放參拜）\n12/25 16:00 小
+ 琉球聯營碼頭（白沙尾）下船\n12/25 18:00 小琉球朝天宮 
+ 入廟安座\n12/26 07:00 小琉球朝天宮 起駕（第二天）\n12/26 
+ 07:15 五連宮\n12/26 08:30 三仙宮\n12/26 09:10 水仙宮\n12/26 09:20
+  騰風宮\n12/26 10:00 福泉宮\n12/26 11:15 朝慈宮\n12/26 12:00 三
+ 隆宮（午餐休息）\n12/26 13:00 三隆宮 續行\n12/26 13:30 碧雲
+ 寺\n12/26 14:00 姚池宮\n12/26 14:40 天南國小、天南福安宮一
+ 帶（休息）\n12/26 16:40 三興宮\n12/26 17:10 上杉福安宮\n12/26
+  17:40 小琉球朝天宮 安座\n12/27 08:36 小琉球朝天宮 起駕（
+ 第三天）\n12/27 09:10 聖后宮\n12/27 10:00 水興宮\n12/27 10:40 
+ 王母宮金都府\n12/27 11:40 池隆宮\n12/27 12:20 琉球城隍廟（
+ 午餐休息）\n12/27 14:36 白沙尾碼頭 送駕
+LOCATION:屏東縣琉球鄉上福村上杉路55號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=xiaoliuqiu
+ -beigang-2026
+STATUS:CONFIRMED
+GEO:22.34277;120.36819
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:小琉球朝天宮 真感心作伙迓媽祖 北港媽祖・小
+ 琉球朝天宮聯合遶境
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
