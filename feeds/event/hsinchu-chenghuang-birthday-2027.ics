@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:新竹都城隍廟 新竹都城隍廟 城隍爺神明生日
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:hsinchu-chenghuang-birthday-2027@temple-site
+DTSTAMP:20261222T141355Z
+DTSTART:20270105T010000Z
+DTEND:20270106T100000Z
+SUMMARY:新竹都城隍廟 新竹都城隍廟 城隍爺神明生日
+DESCRIPTION:新竹都城隍廟城隍爺神明生日，連續兩天在廟口
+ 慶祝。1/5（二）從早上到晚上有學校、國樂團和武術隊
+ 表演，晚上 11 點 10 分暖壽；1/6（三）上午 9 點祝壽三獻
+ ，下午 2 點大典。\n\n即時位置、交管、公告：https://taiwa
+ n-indie-lab.github.io/temple-site/event.html?id=hsinchu-chenghuang-birthda
+ y-2027\n\n預定行程：\n01/05 09:00 學校團體表演（上午場）\n
+ 01/05 13:00 學校與樂團表演（下午場）\n01/05 19:00 竹塹威靈
+ 武術隊\n01/05 23:10 暖壽團拜\n01/06 09:00 祝壽三獻道場\n01/06
+  14:00 神明生日大典\n01/06 17:00 中華城隍文化總會祝壽團
+ 拜\n01/06 18:00 活動結束
+LOCATION:新竹市北區中山里14鄰中山路75號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=hsinchu-ch
+ enghuang-birthday-2027
+STATUS:CONFIRMED
+GEO:24.80449;120.9659
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:新竹都城隍廟 新竹都城隍廟 城隍爺神明生日
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

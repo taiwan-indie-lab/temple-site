@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:小琉球朝天宮 真感心作伙迓媽祖 北港媽祖・小
+ 琉球朝天宮聯合遶境
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:xiaoliuqiu-beigang-2026@temple-site
+DTSTAMP:20261222T141355Z
+DTSTART:20261224T230000Z
+DTEND:20261227T063600Z
+SUMMARY:小琉球朝天宮 真感心作伙迓媽祖 北港媽祖・小琉
+ 球朝天宮聯合遶境
+DESCRIPTION:北港媽祖第一次到小琉球。12/25（五）小琉球朝
+ 天宮渡海接駕，海上遶境一圈後在白沙尾上岸；12/26（六
+ ）早上 7 點環島遶境一整天；12/27（日）早上再走大福、
+ 大寮、漁福，下午 2 點 36 分在碼頭送駕。\n\n即時位置、
+ 交管、公告：https://taiwan-indie-lab.github.io/temple-site/event.htm
+ l?id=xiaoliuqiu-beigang-2026\n\n預定行程：\n12/25 07:00 小琉球朝
+ 天宮 祈福誦經\n12/25 09:00 小琉球朝天宮 藝陣展演、書畫
+ 揮毫\n12/25 12:26 小琉球朝天宮 起馬，前往東港接駕\n12/25 
+ 14:00 東港海巡安檢所 接駕（不開放參拜）\n12/25 16:00 小
+ 琉球聯營碼頭（白沙尾）下船\n12/25 18:00 小琉球朝天宮 
+ 入廟安座\n12/26 07:00 小琉球朝天宮 起駕（第二天）\n12/26 
+ 07:15 五連宮\n12/26 08:30 三仙宮\n12/26 09:10 水仙宮\n12/26 09:20
+  騰風宮\n12/26 10:00 福泉宮\n12/26 11:15 朝慈宮\n12/26 12:00 三
+ 隆宮（午餐休息）\n12/26 13:00 三隆宮 續行\n12/26 13:30 碧雲
+ 寺\n12/26 14:00 姚池宮\n12/26 14:40 天南國小、天南福安宮一
+ 帶（休息）\n12/26 16:40 三興宮\n12/26 17:10 上杉福安宮\n12/26
+  17:40 小琉球朝天宮 安座\n12/27 08:36 小琉球朝天宮 起駕（
+ 第三天）\n12/27 09:10 聖后宮\n12/27 10:00 水興宮\n12/27 10:40 
+ 王母宮金都府\n12/27 11:40 池隆宮\n12/27 12:20 琉球城隍廟（
+ 午餐休息）\n12/27 14:36 白沙尾碼頭 送駕
+LOCATION:屏東縣琉球鄉上福村上杉路55號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=xiaoliuqiu
+ -beigang-2026
+STATUS:CONFIRMED
+GEO:22.34277;120.36819
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:小琉球朝天宮 真感心作伙迓媽祖 北港媽祖・小
+ 琉球朝天宮聯合遶境
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
