@@ -65,6 +65,14 @@ FOOT = """  <footer><p>內容整理自政府觀光、文化單位與媒體的公
 
 def para(xs): return "".join(f"<p>{x}</p>" for x in xs)
 
+def food_html(s):
+    f = s.get("food")
+    if not f: return ""
+    items = "".join(f"<li><b>{e(n)}</b>：{e(t)}</li>" for n, t in f["items"])
+    src = "、".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>' for t, u in f["src"])
+    return f"""<section class="card st-sec no-print" id="food"><h2>🍜 拜完吃什麼？</h2><p>{e(f["intro"])}</p><ul>{items}</ul>
+      <p class="muted" style="font-size:.85rem">店家資料整理自：{src}。小店常會調整營業時間或歇業，出發前請先查一下。本站與店家沒有合作，不收廣告費。</p></section>"""
+
 order = {s["slug"]: i for i, s in enumerate(S)}
 for i, s in enumerate(S):
     q = s["quiz"]
@@ -93,6 +101,7 @@ for i, s in enumerate(S):
     <section class="card st-sec quiz"><h2>❓ 考考你</h2><p><b>{e(q["q"])}</b></p>{opts}
       <details><summary>看答案</summary><p>答案是 <b>{"ABC"[q["answer"]]}. {e(q["options"][q["answer"]])}</b>。{e(q["why"])}</p></details></section>
     <section class="card st-sec"><h2>💭 想一想、聊一聊</h2><p>{e(s["think"])}</p><p class="write"></p><p class="write"></p></section>
+    {food_html(s)}
     <section class="card src"><h2>📚 資料出處</h2><ul>{src}</ul></section>
     <nav class="st-nav no-print">
       {f'<a class="btn ghost" href="{prev["slug"]}.html">‹ {e(prev["name"])}</a>' if prev else '<span></span>'}
