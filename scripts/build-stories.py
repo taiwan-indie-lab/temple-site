@@ -119,7 +119,7 @@ for i, s in enumerate(S):
 """
     open(f'stories/{s["slug"]}.html', "w", encoding="utf-8").write(out)
 
-cards = "".join(f'<a class="card st-card" href="{s["slug"]}.html"><span class="emoji" aria-hidden="true">{s["emoji"]}</span><b>{e(s["name"])}</b><br><small class="muted">📍 {e(s["place"])}・{e(s["god"])}</small><p>{e(s["tagline"])}</p></a>' for s in S)
+cards = "".join(f'<a class="card st-card" href="{s["slug"]}.html"><span class="emoji" aria-hidden="true">{s["emoji"]}</span><b>{e(s["name"])}</b><br><small class="muted">📍 {e(s["place"])}・{e(s["god"])}</small><p>{e(s["tagline"])}{"　<span class=\"badge\">🍜 附近美食</span>" if s.get("food") else ""}</p></a>' for s in S)
 idx = head("廟宇故事・鄉土小教室", f'{len(S)} 間臺灣代表性廟宇的由來、神明故事、建築看點與「考考你」，用國小學生看得懂的話寫成，可投影、可列印成學習單。', "stories/") + f"""
   <header class="topbar"><a href="../index.html">‹ 全台</a><h1>📖 廟宇故事</h1></header>
   <main class="wrap">
