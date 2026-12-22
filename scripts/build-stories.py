@@ -3,6 +3,7 @@
 也會更新 assets/js/temple.js 裡 /*STORIES*/ 那一行（寺廟頁顯示「讀這間廟的故事」）。
 用法：python3 scripts/build-stories.py"""
 import json, os, re, html
+from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = "https://taiwan-indie-lab.github.io/temple-site/"
@@ -68,7 +69,9 @@ def para(xs): return "".join(f"<p>{x}</p>" for x in xs)
 def food_html(s):
     f = s.get("food")
     if not f: return ""
-    items = "".join(f"<li><b>{e(n)}</b>：{e(t)}</li>" for n, t in f["items"])
+    # 每家店附 Google 地圖搜尋連結（店名＋廟所在的區），從臉書點進來的人可以直接找路
+    gm = lambda n: "https://www.google.com/maps/search/?api=1&query=" + quote(f"{n} {s.get('place', '')}")
+    items = "".join(f'<li><b>{e(n)}</b>：{e(t)} <a class="food-map" href="{e(gm(n))}" target="_blank" rel="noopener">📍 地圖</a></li>' for n, t in f["items"])
     src = "、".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>' for t, u in f["src"])
     return f"""<section class="card st-sec no-print" id="food"><h2>🍜 拜完吃什麼？</h2><p>{e(f["intro"])}</p><ul>{items}</ul>
       <p class="muted" style="font-size:.85rem">店家資料整理自：{src}。小店常會調整營業時間或歇業，出發前請先查一下。本站與店家沒有合作，不收廣告費。</p></section>"""
@@ -116,7 +119,7 @@ for i, s in enumerate(S):
 """
     open(f'stories/{s["slug"]}.html', "w", encoding="utf-8").write(out)
 
-cards = "".join(f'<a class="card st-card" href="{s["slug"]}.html"><span class="emoji" aria-hidden="true">{s["emoji"]}</span><b>{e(s["name"])}</b><br><small class="muted">📍 {e(s["place"])}・{e(s["god"])}</small><p>{e(s["tagline"])}</p></a>' for s in S)
+cards = "".join(f'<a class="card st-card" href="{s["slug"]}.html"><span class="emoji" aria-hidden="true">{s["emoji"]}</span><b>{e(s["name"])}</b><br><small class="muted">📍 {e(s["place"])}・{e(s["god"])}</small><p>{e(s["tagline"])}{"　<span class=\"badge\">🍜 附近美食</span>" if s.get("food") else ""}</p></a>' for s in S)
 idx = head("廟宇故事・鄉土小教室", f'{len(S)} 間臺灣代表性廟宇的由來、神明故事、建築看點與「考考你」，用國小學生看得懂的話寫成，可投影、可列印成學習單。', "stories/") + f"""
   <header class="topbar"><a href="../index.html">‹ 全台</a><h1>📖 廟宇故事</h1></header>
   <main class="wrap">
