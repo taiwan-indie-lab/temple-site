@@ -477,3 +477,5 @@ main#app { min-height: calc(100vh - 120px); }
 .timeline li.day-off { display: none; }
 .timeline li.day-head .day-toggle { float: right; font-size: .95rem; padding: 2px 0; }
 @media print { .timeline li.day-off { display: block; } .day-toggle { display: none; } }
+/* 故事頁「拜完吃什麼？」每家店的地圖連結 */
+.food-map { font-size: .9rem; white-space: nowrap; margin-left: 4px; }
