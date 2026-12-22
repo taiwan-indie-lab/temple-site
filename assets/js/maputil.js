@@ -97,7 +97,12 @@
   function fitPoints(map, coords, opts) {
     if (!coords.length) return;
     const b = coords.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
-    map.fitBounds(b, Object.assign({ padding: 60, maxZoom: 15.5, pitch: 50, bearing: -15, duration: 0 }, opts));
+    const o = Object.assign({ padding: 60, maxZoom: 15.5, pitch: 50, bearing: -15, duration: 0 }, opts);
+    // 傾斜狀態下 fitBounds 算得不準（點會跑到畫面邊緣外）：先用俯視算中心和縮放，再傾斜；傾斜後遠處變小，縮放退一點
+    const cam = map.cameraForBounds(b, { padding: o.padding, bearing: o.bearing, maxZoom: o.maxZoom });
+    if (!cam) return map.fitBounds(b, o);
+    const view = { center: cam.center, zoom: Math.min(o.maxZoom, cam.zoom - (o.pitch > 20 ? 0.25 : 0)), bearing: o.bearing, pitch: o.pitch };
+    if (o.duration) map.easeTo(Object.assign(view, { duration: o.duration })); else map.jumpTo(view);
   }
 
   // 標籤避讓：很多活動擠在一起時，重疊的標籤縮成小圓點（只留圖示），點一下照樣跳出說明。

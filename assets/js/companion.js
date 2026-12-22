@@ -52,8 +52,9 @@
     const mEl = document.createElement("div");
     mEl.className = "xk-marker";
     mEl.innerHTML = `<div class="xk-bubble" role="status"></div><div class="xk-fig"></div>`;
+    mEl.style.zIndex = "150";   // 蓋在停駕點號碼上面；小香（含對話框）放在神轎下方，不會擋住神轎
     mEl.title = "小香（點我聽小提醒）";
-    const marker = new maplibregl.Marker({ element: mEl, anchor: "bottom", offset: [-34, 14] });
+    const marker = new maplibregl.Marker({ element: mEl, anchor: "top", offset: [-34, 24] });
     mEl.addEventListener("click", e => { e.stopPropagation(); nextTip(); });
 
     // ---------- 狀態 ----------

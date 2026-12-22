@@ -233,8 +233,17 @@
   // 拉遠看整條路線時，供餐／廁所圖示縮小，不要蓋住停駕點
   const farPoi = () => map.getContainer().classList.toggle("poi-far", map.getZoom() < 14.5);
   map.on("zoomend", farPoi); map.on("load", farPoi);
-  const fitRoute = (o) => MapUtil.fitPoints(map, line.concat((ev.pois || []).map(p => [p.lng, p.lat])), o);
-  fitRoute();
+  // 手機地圖小，外框留白別太大（以前固定 60px，路線只佔中間一小塊）
+  const pad = Math.max(24, Math.min(60, Math.round(map.getContainer().clientWidth / 10)));
+  const fitRoute = (o) => MapUtil.fitPoints(map, line.concat((ev.pois || []).map(p => [p.lng, p.lat])), Object.assign({ padding: pad }, o));
+  // 活動進行中：一打開就看神轎附近（神轎＋前一站＋下一站），不用自己放大；要看全程按「看整條路線」
+  const nearNow = pos && pos.lngLat && !V
+    ? [pos.lngLat].concat([pos.idx, pos.nextIdx].map(i => stops[i]).filter(Boolean).map(x => [x.lng, x.lat]))
+    : null;
+  // 加上對稱點，讓神轎在畫面正中間（不會因為是最邊邊的點而貼在地圖邊緣）
+  const P0 = nearNow && nearNow[0];
+  if (nearNow && nearNow.length > 1) MapUtil.fitPoints(map, nearNow.concat(nearNow.map(p => [2 * P0[0] - p[0], 2 * P0[1] - p[1]])), { padding: pad, maxZoom: 16 });
+  else fitRoute();
   MapUtil.onStyle(map, () => {
     map.addSource("route", { type: "geojson", data: { type: "Feature", geometry: { type: "LineString", coordinates: line } } });
     map.addLayer({ id: "route-casing", type: "line", source: "route", paint: { "line-color": "#fff", "line-width": 10 }, layout: { "line-cap": "round", "line-join": "round" } });
