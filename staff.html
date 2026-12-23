@@ -20,6 +20,7 @@
     .st { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 1rem; }
     .st th, .st td { border: 1px solid #999; padding: 6px 8px; vertical-align: top; text-align: left; }
     .st th { background: #f3e6d8; }
+    .st td:not(.t):not(.n) { overflow-wrap: anywhere; }   /* 樂團英文名很長時可以換行 */
     .st td.t { font-size: 1.35rem; font-weight: 800; white-space: nowrap; }
     .st td.n { width: 2.2em; text-align: center; font-weight: 800; }
     .st td.ok, .st th:last-child { width: 5.5em; white-space: nowrap; }
