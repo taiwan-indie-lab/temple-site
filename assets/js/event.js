@@ -171,6 +171,8 @@
       </div>`).join("")}
     </section>` : ""}
 
+    ${nearbyHtml()}
+
     <section class="card ex-practical">
       <h2>🛕 宮廟資訊</h2>
       <p>📍 ${T.esc(ev.temple.address || "")}</p>
@@ -517,6 +519,21 @@ ${wpts.join("\n")}
   }
 
   // 多日活動：每天第一站前面加「第 N 天」標題，長長的行程比較好找
+  // 同時段附近的其他活動（例如屏東 12/25～27 同時有慈鳳宮遶境、白沙屯媽祖贊境、小琉球迎北港媽祖）：前後 12 小時、30 公里內
+  function nearbyHtml() {
+    if (ev.demo) return "";
+    const pts = e => [[e.temple.lng, e.temple.lat]].concat((e.stops || []).map(x => [x.lng, x.lat])).filter(p => p[0] && p[1]);
+    const mine = pts(ev), H = 12 * 3600e3;
+    const list = data.events.filter(o => o.id !== ev.id && !o.demo && !/^(cancelled|postponed|done)$/.test(T.eventStatus(o).key) &&
+        new Date(o.start).getTime() - H <= end.getTime() && new Date(o.end).getTime() + H >= start.getTime())
+      .map(o => ({ o, d: Math.min(...pts(o).flatMap(p => mine.map(q => T.distM(p, q)))) }))
+      .filter(x => x.d <= 30000).sort((a, b) => new Date(a.o.start) - new Date(b.o.start)).slice(0, 5);
+    if (!list.length) return "";
+    return `<section class="card nearby-ev"><h2>🎉 同時段附近還有</h2>
+      <p class="muted">前後半天內、30 公里內的其他廟會活動，可以順道安排。</p>
+      <ul class="src-list">${list.map(({ o, d }) => `<li><a href="event.html?id=${encodeURIComponent(o.id)}${keepNow}"><b>${T.esc(o.title)}</b></a>
+        <span class="muted">${T.esc(o.temple.name)}｜${T.shortDate(new Date(o.start))}${T.shortDate(new Date(o.start)) !== T.shortDate(new Date(o.end)) ? " ～ " + T.shortDate(new Date(o.end)) : ""}｜${d < 1000 ? "很近" : "約 " + T.distText(d)}</span></li>`).join("")}</ul></section>`;
+  }
   function dayHead(s, idx) {
     if (!multi) return "";
     const dayNo = x => { const [y, m, dd] = T.ymd(x); return Date.UTC(y, m - 1, dd) / 864e5; };
