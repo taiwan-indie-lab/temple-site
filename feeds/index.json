@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T07:40:32+08:00",
+ "updatedAt": "2026-12-23T20:53:18+08:00",
  "lunar": [
   "lunar-1-15",
   "lunar-2-16"
  ],
- "govFest": 15,
- "all": 9,
+ "govFest": 16,
+ "all": 12,
  "events": [
   "luermen-fireworks-2027",
   "beitou-zhoumei-sanwang-2026",
@@ -15,14 +15,18 @@
   "baishatun-donggang-2026",
   "baishatun-pingtung-2026",
   "xiaoliuqiu-beigang-2026",
-  "hsinchu-chenghuang-birthday-2027"
+  "hsinchu-chenghuang-birthday-2027",
+  "pingtung-cifeng-eve-2026",
+  "xiluo-bliever-vibes-2026",
+  "lungshan-huguo-2027"
  ],
  "counties": {
-  "屏東縣": 4,
+  "屏東縣": 5,
   "新北市": 1,
   "新竹市": 1,
   "桃園市": 1,
-  "臺北市": 1,
-  "臺南市": 1
+  "臺北市": 2,
+  "臺南市": 1,
+  "雲林縣": 1
  }
 }

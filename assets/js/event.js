@@ -577,6 +577,10 @@ ${wpts.join("\n")}
     if (t >= last) return { idx: list.length, nextIdx: -1, pct: 100, lngLat: null, done: true, atStop: false, text: "活動已結束", sub: "感謝大家參與，回程注意安全！" };
     let i = 0; while (i < list.length - 2 && at(list[i + 1]) <= t) i++;
     const nx = list[i + 1], mins = Math.round((at(nx) - t) / 60000);
+    // 多天的活動：當天最後一個節目過了 90 分鐘、下一個在隔天，不要整晚都說「正在進行」
+    if (T.shortDate(list[i].adj) !== T.shortDate(nx.adj) && at(nx) - at(list[i]) > 6 * 36e5 && t - at(list[i]) > 90 * 60000)
+      return { idx: i, nextIdx: i + 1, pct: Math.round((t - first) / (last - first) * 100), lngLat: null, atStop: true,
+        text: "這一天的節目結束了", sub: `${T.shortDate(nx.adj)} ${T.timeText(nx.adj)} 繼續：${nx.name}` };
     return { idx: i, nextIdx: i + 1, pct: Math.round((t - first) / (last - first) * 100), lngLat: null, atStop: true,
       text: `正在進行：${list[i].name}`, sub: `下一段「${nx.name}」約 ${T.timeText(nx.adj)}（${mins >= 60 ? Math.floor(mins / 60) + " 小時 " : ""}${mins % 60} 分鐘後）` };
   }
