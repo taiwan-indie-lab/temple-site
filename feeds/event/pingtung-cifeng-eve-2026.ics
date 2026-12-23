@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:屏東慈鳳宮 阿猴媽祖 起駕之夜嘉年華踩街
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pingtung-cifeng-eve-2026@temple-site
+DTSTAMP:20261223T125318Z
+DTSTART:20261224T110000Z
+DTEND:20261224T130000Z
+SUMMARY:屏東慈鳳宮 阿猴媽祖 起駕之夜嘉年華踩街
+DESCRIPTION:屏東慈鳳宮建廟 290 周年遶境的前一晚，先在街
+ 頭熱鬧一場。12/24（四）晚上 7 點從屏東縣立體育館出發
+ ，走仁愛路、公園路、中正路、永福路到慈鳳宮，有森
+ 巴鼓、街舞、氣球和啦啦隊；8 點半恭迎媽祖登轎祈福。
+ \n\n即時位置、交管、公告：https://taiwan-indie-lab.github.io/te
+ mple-site/event.html?id=pingtung-cifeng-eve-2026\n\n預定行程：\n12/24
+  19:00 踩街遊行出發（屏東縣立體育館）\n12/24 19:20 經過
+ 屏東公園、太平洋百貨一帶\n12/24 19:50 慈鳳宮廟前廣場表
+ 演\n12/24 20:30 恭迎媽祖登轎祈福\n12/24 21:00 活動結束
+LOCATION:屏東縣屏東市中山路39號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=pingtung-c
+ ifeng-eve-2026
+STATUS:CONFIRMED
+GEO:22.67096;120.4863
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:屏東慈鳳宮 阿猴媽祖 起駕之夜嘉年華踩街
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261222d">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261223a">
   <style>
     body { background: #fff; }
     .sheet { max-width: 900px; margin: 12px auto; padding: 0 14px 30px; }
@@ -20,6 +20,7 @@
     .st { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 1rem; }
     .st th, .st td { border: 1px solid #999; padding: 6px 8px; vertical-align: top; text-align: left; }
     .st th { background: #f3e6d8; }
+    .st td:not(.t):not(.n) { overflow-wrap: anywhere; }   /* 樂團英文名很長時可以換行 */
     .st td.t { font-size: 1.35rem; font-weight: 800; white-space: nowrap; }
     .st td.n { width: 2.2em; text-align: center; font-weight: 800; }
     .st td.ok, .st th:last-child { width: 5.5em; white-space: nowrap; }
@@ -39,8 +40,8 @@
   </div>
   <div class="sheet" id="sheet">載入中…</div>
   <script defer src="assets/vendor/qrcode.js"></script>
-  <script defer src="assets/js/config.js?v=20261222d"></script>
-  <script defer src="assets/js/common.js?v=20261222d"></script>
-  <script defer src="assets/js/staff.js?v=20261222d"></script>
+  <script defer src="assets/js/config.js?v=20261223a"></script>
+  <script defer src="assets/js/common.js?v=20261223a"></script>
+  <script defer src="assets/js/staff.js?v=20261223a"></script>
 </body>
 </html>

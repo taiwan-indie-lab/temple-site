@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//temple-site//feeds//TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:雲林縣廟會遶境（廟會通）
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:xiluo-bliever-vibes-2026@temple-site
+DTSTAMP:20261223T125318Z
+DTSTART:20261226T020000Z
+DTEND:20261227T134500Z
+SUMMARY:西螺福興宮 信徒文化季 西螺太平媽酬神音樂節
+DESCRIPTION:和神明一起聽團。12/26（六）、12/27（日）在西
+ 螺福興宮前的延平老街，台、日、韓 12 組演出，免門票
+ 自由入場。第一天下午 1 點太平媽登轎，重機載眾神遊
+ 西螺；第二天下午 4 點素還真恭讀祈福疏文。原訂 10 月
+ ，因颱風延期改到這兩天。\n\n即時位置、交管、公告：h
+ ttps://taiwan-indie-lab.github.io/temple-site/event.html?id=xiluo-bliever-
+ vibes-2026\n\n預定行程：\n12/26 10:00 主舞台祭台\n12/26 11:00 
+ 重機集結\n12/26 13:00 太平媽登轎、眾神重機巡遊\n12/26 16:0
+ 0 眾神紅壇登殿、五方小法宴王\n12/26 17:00 來者何人 Whoou!
+ \n12/26 18:00 卜星慧\n12/26 18:50 柯大堡\n12/26 19:35 吳永吉 Kiat
+  Táng 與礦工兄弟\n12/27 13:00 攤位、廟會體驗、神行盃賽
+ 車\n12/27 16:00 素還真恭讀祈福疏文\n12/27 16:45 現代扮仙（
+ 法比、鳳鳴齋國樂團）\n12/27 17:30 安妮塔克\n12/27 18:15 SILK
+ YWARMS（韓國）\n12/27 19:00 固定客\n12/27 19:45 奏手候（日本
+ ）\n12/27 20:30 裝咖人\n12/27 21:15 林頤原\n12/27 21:45 散場
+LOCATION:雲林縣西螺鎮延平路180號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=xiluo-blie
+ ver-vibes-2026
+STATUS:CONFIRMED
+GEO:23.80134;120.4607
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:西螺福興宮 信徒文化季 西螺太平媽酬神音樂節
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:luermen-fireworks-2027@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20270220T114500Z
 DTEND:20270220T140000Z
 SUMMARY:正統鹿耳門聖母廟 2027 元宵「花火迎春」高空煙火
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:beitou-zhoumei-sanwang-2026@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20261220T050000Z
 DTEND:20261220T083000Z
 SUMMARY:北投洲美三王宮 古公三王聖誕暨新廟安座 10 週年
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zhongli-renhai-2026@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20261220T060000Z
 DTEND:20261220T100000Z
 SUMMARY:中壢仁海宮 天上聖母南巡進香回駕遶境
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:banqiao-xuejing-2026@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20261227T003000Z
 DTEND:20261227T043000Z
 SUMMARY:板橋薛敬堂 五年薛千歲南巡鑑醮圓滿回駕 浮洲迎
@@ -130,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pingtung-cifeng-290-2026@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20261225T000000Z
 DTEND:20261227T093000Z
 SUMMARY:屏東慈鳳宮 建廟 290 周年 阿猴媽祖平安遶境大典
@@ -179,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:baishatun-donggang-2026@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20261225T030000Z
 DTEND:20261226T100000Z
 SUMMARY:白沙屯拱天宮 白沙屯媽祖 東港贊境
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:baishatun-pingtung-2026@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20261227T010000Z
 DTEND:20261227T043000Z
 SUMMARY:白沙屯拱天宮 白沙屯媽祖 屏東市天后宮入火安座
@@ -239,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:xiaoliuqiu-beigang-2026@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20261224T230000Z
 DTEND:20261227T063600Z
 SUMMARY:小琉球朝天宮 真感心作伙迓媽祖 北港媽祖・小琉
@@ -278,7 +278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hsinchu-chenghuang-birthday-2027@temple-site
-DTSTAMP:20261222T234032Z
+DTSTAMP:20261223T125318Z
 DTSTART:20270105T010000Z
 DTEND:20270106T100000Z
 SUMMARY:新竹都城隍廟 新竹都城隍廟 城隍爺神明生日
@@ -300,6 +300,91 @@ GEO:24.80449;120.9659
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:新竹都城隍廟 新竹都城隍廟 城隍爺神明生日
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pingtung-cifeng-eve-2026@temple-site
+DTSTAMP:20261223T125318Z
+DTSTART:20261224T110000Z
+DTEND:20261224T130000Z
+SUMMARY:屏東慈鳳宮 阿猴媽祖 起駕之夜嘉年華踩街
+DESCRIPTION:屏東慈鳳宮建廟 290 周年遶境的前一晚，先在街
+ 頭熱鬧一場。12/24（四）晚上 7 點從屏東縣立體育館出發
+ ，走仁愛路、公園路、中正路、永福路到慈鳳宮，有森
+ 巴鼓、街舞、氣球和啦啦隊；8 點半恭迎媽祖登轎祈福。
+ \n\n即時位置、交管、公告：https://taiwan-indie-lab.github.io/te
+ mple-site/event.html?id=pingtung-cifeng-eve-2026\n\n預定行程：\n12/24
+  19:00 踩街遊行出發（屏東縣立體育館）\n12/24 19:20 經過
+ 屏東公園、太平洋百貨一帶\n12/24 19:50 慈鳳宮廟前廣場表
+ 演\n12/24 20:30 恭迎媽祖登轎祈福\n12/24 21:00 活動結束
+LOCATION:屏東縣屏東市中山路39號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=pingtung-c
+ ifeng-eve-2026
+STATUS:CONFIRMED
+GEO:22.67096;120.4863
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:屏東慈鳳宮 阿猴媽祖 起駕之夜嘉年華踩街
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:xiluo-bliever-vibes-2026@temple-site
+DTSTAMP:20261223T125318Z
+DTSTART:20261226T020000Z
+DTEND:20261227T134500Z
+SUMMARY:西螺福興宮 信徒文化季 西螺太平媽酬神音樂節
+DESCRIPTION:和神明一起聽團。12/26（六）、12/27（日）在西
+ 螺福興宮前的延平老街，台、日、韓 12 組演出，免門票
+ 自由入場。第一天下午 1 點太平媽登轎，重機載眾神遊
+ 西螺；第二天下午 4 點素還真恭讀祈福疏文。原訂 10 月
+ ，因颱風延期改到這兩天。\n\n即時位置、交管、公告：h
+ ttps://taiwan-indie-lab.github.io/temple-site/event.html?id=xiluo-bliever-
+ vibes-2026\n\n預定行程：\n12/26 10:00 主舞台祭台\n12/26 11:00 
+ 重機集結\n12/26 13:00 太平媽登轎、眾神重機巡遊\n12/26 16:0
+ 0 眾神紅壇登殿、五方小法宴王\n12/26 17:00 來者何人 Whoou!
+ \n12/26 18:00 卜星慧\n12/26 18:50 柯大堡\n12/26 19:35 吳永吉 Kiat
+  Táng 與礦工兄弟\n12/27 13:00 攤位、廟會體驗、神行盃賽
+ 車\n12/27 16:00 素還真恭讀祈福疏文\n12/27 16:45 現代扮仙（
+ 法比、鳳鳴齋國樂團）\n12/27 17:30 安妮塔克\n12/27 18:15 SILK
+ YWARMS（韓國）\n12/27 19:00 固定客\n12/27 19:45 奏手候（日本
+ ）\n12/27 20:30 裝咖人\n12/27 21:15 林頤原\n12/27 21:45 散場
+LOCATION:雲林縣西螺鎮延平路180號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=xiluo-blie
+ ver-vibes-2026
+STATUS:CONFIRMED
+GEO:23.80134;120.4607
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:西螺福興宮 信徒文化季 西螺太平媽酬神音樂節
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lungshan-huguo-2027@temple-site
+DTSTAMP:20261223T125318Z
+DTSTART:20270109T010000Z
+DTEND:20270111T100000Z
+SUMMARY:艋舺龍山寺 艋舺龍山寺 護國息災祈福大法會
+DESCRIPTION:艋舺龍山寺後殿關聖帝君、關平太子、周倉將軍
+ 聖像修了兩年，已經回到殿裡。寺方在 1/9（六）到 1/11
+ （一）連續三天辦護國息災祈福大法會，最後一天下午 2
+  點是三大士焰口。\n\n即時位置、交管、公告：https://taiw
+ an-indie-lab.github.io/temple-site/event.html?id=lungshan-huguo-2027\n\n
+ 預定行程：\n01/09 09:00 灑淨、金剛經\n01/09 10:30 普門品、
+ 佛前大供\n01/09 14:00 仁王經\n01/09 16:30 三皈依、隨堂開示\
+ n01/10 09:00 金光明經\n01/10 10:30 金光明經、佛前大供\n01/10 
+ 14:00 金光明經\n01/10 16:30 三皈依、隨堂開示\n01/11 09:00 供
+ 佛齋天\n01/11 14:00 三大士焰口\n01/11 18:00 法會圓滿
+LOCATION:臺北市萬華區廣州街211號
+URL:https://taiwan-indie-lab.github.io/temple-site/event.html?id=lungshan-h
+ uguo-2027
+STATUS:CONFIRMED
+GEO:25.03678;121.4999
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:艋舺龍山寺 艋舺龍山寺 護國息災祈福大法會
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
