@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:00:00+08:00",
+  "updatedAt": "2026-12-24T20:20:00+08:00",
   "refreshNote": "資料每 3 天更新一次；即時異動請看頁面上方公告列。",
   "events": [
     {
@@ -1521,6 +1521,16 @@
       "delayMinutes": 0,
       "announcements": [
         {
+          "time": "2026-12-24T20:20:00+08:00",
+          "level": "info",
+          "text": "出發前一晚核對：時間、路線沒有異動。媽祖出發後可以看拱天宮官網的 GPS 即時地圖（連結在本頁資料來源）。12/24 的報導寫 25 日約 17:00、26 日約 16:00 就會到駐駕的廟，比公告的 18:00 早，想接駕請提早到。"
+        },
+        {
+          "time": "2026-12-24T20:20:00+08:00",
+          "level": "warn",
+          "text": "開車注意：12/25 早上 9 點到下午 1 點是屏鵝公路南下車潮高峰。警方會加強疏導東港朝隆路、中山路和東琉碼頭周邊，並隨隊伍機動管制路口。"
+        },
+        {
           "time": "2026-12-22T22:30:00+08:00",
           "level": "warn",
           "text": "公告的時間只有：12/25 11:00 接駕、13:30 起駕、18:00 駐駕東隆宮；12/26 8:00 起駕、13:30 起駕、18:00 駐駕東南宮。其他各站時間是本站依路程推估，白沙屯媽祖常有臨時停駕，請以現場為準。"
@@ -1718,6 +1728,21 @@
           "kind": "temple",
           "name": "白沙屯拱天宮官方臉書",
           "url": "https://www.facebook.com/bstmz"
+        },
+        {
+          "kind": "temple",
+          "name": "白沙屯媽祖 GPS 即時地圖（拱天宮官網）",
+          "url": "https://www.baishatunmazu.org.tw/gps/live-map.php?activity_code=donggang_2026_zanjing&lang=zh&date=2026-12-25"
+        },
+        {
+          "kind": "news",
+          "name": "ETtoday：連假遶境交通疏導（12/24）",
+          "url": "https://www.ettoday.net/news/20261224/3293830.htm"
+        },
+        {
+          "kind": "news",
+          "name": "自由時報：屏東連假遶境行程（12/24）",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5682277"
         }
       ],
       "credit": "本頁由廟會通依公開資訊整理，非廟方官方網站；行程以拱天宮、東港各宮廟公告及現場為準。",
@@ -1765,6 +1790,11 @@
       },
       "delayMinutes": 0,
       "announcements": [
+        {
+          "time": "2026-12-24T20:20:00+08:00",
+          "level": "info",
+          "text": "12/24 晚上核對：時間、路線沒有異動。當天可以看拱天宮官網的 GPS 即時地圖（連結在本頁資料來源）。12/27 下午 3 點到 7 點是屏鵝公路北返車潮高峰，回程請避開。"
+        },
         {
           "time": "2026-12-22T22:30:00+08:00",
           "level": "warn",
@@ -1821,6 +1851,16 @@
           "kind": "temple",
           "name": "白沙屯拱天宮官方臉書",
           "url": "https://www.facebook.com/bstmz"
+        },
+        {
+          "kind": "temple",
+          "name": "白沙屯媽祖 GPS 即時地圖（拱天宮官網）",
+          "url": "https://www.baishatunmazu.org.tw/gps/live-map.php?activity_code=donggang_2026_zanjing&lang=zh&date=2026-12-27"
+        },
+        {
+          "kind": "news",
+          "name": "ETtoday：連假遶境交通疏導（12/24）",
+          "url": "https://www.ettoday.net/news/20261224/3293830.htm"
         }
       ],
       "credit": "本頁由廟會通依公開資訊整理，非廟方官方網站；行程以拱天宮、屏東市天后宮公告及現場為準。",
@@ -1853,6 +1893,16 @@
       },
       "delayMinutes": 0,
       "announcements": [
+        {
+          "time": "2026-12-24T20:20:00+08:00",
+          "level": "info",
+          "text": "出發前一晚核對：時間、路線沒有異動。小琉球朝天宮已開放 GPS，隨時看得到媽祖走到哪裡（連結在本頁資料來源的廟方貼文）。"
+        },
+        {
+          "time": "2026-12-24T20:20:00+08:00",
+          "level": "warn",
+          "text": "要搭船的人請多留停車和候船時間：12/25 早上 9 點到下午 1 點是屏鵝公路南下車潮高峰，東琉碼頭周邊會加強疏導。"
+        },
         {
           "time": "2026-12-22T22:30:00+08:00",
           "level": "warn",
@@ -2133,6 +2183,16 @@
           "kind": "temple",
           "name": "北港朝天宮官方臉書（登船與接駕說明）",
           "url": "https://www.facebook.com/beigangmatsu"
+        },
+        {
+          "kind": "temple",
+          "name": "小琉球朝天宮官方臉書：媽祖 GPS 連結（12/24）",
+          "url": "https://www.facebook.com/liuqiuma/posts/pfbid02Qz8uSVwJi1YNbWshY4z96T785JyjrrSVgVtYPPY3h57aoJiJenxRoam5fCESE7D6l"
+        },
+        {
+          "kind": "news",
+          "name": "ETtoday：連假遶境交通疏導（12/24）",
+          "url": "https://www.ettoday.net/news/20261224/3293830.htm"
         }
       ],
       "credit": "本頁由廟會通依廟方公告整理，非廟方官方網站；行程以小琉球朝天宮、北港朝天宮公告及現場為準。",
