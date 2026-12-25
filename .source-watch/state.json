@@ -1,12 +1,12 @@
 {
  "https://tw.news.yahoo.com/%E6%AD%A3%E7%B5%B1%E9%B9%BF%E8%80%B3%E9%96%80%E8%81%96%E6%AF%8D%E5%BB%9F%E6%98%8E%E5%B9%B4%E5%85%83%E5%AE%B5%E7%85%99%E7%81%AB-%E9%A6%99%E5%AE%A2%E5%A4%A7%E6%A8%93%E7%99%BE%E9%A4%98%E6%88%BF%E6%97%A9%E5%B7%B2%E8%A8%82%E5%85%89-025536919.html": {
-  "hash": "387f3776e30b7a210351223dba8217d9e8da76edeace365928dba204ef07f217",
-  "changedAt": "2026-12-23T07:40+08:00",
+  "hash": "a17560964e9a2d8632f24975e73b595abc1f3878e44a057ef9735ba33b0609ce",
+  "changedAt": "2026-12-26T07:18+08:00",
   "event": "luermen-fireworks-2027"
  },
  "https://photoexp.com.tw/topics/4166/luermen/": {
-  "hash": "28fbb9cdd510d1d320500f9348e59d4673dbbac0a535d3d86b2c5d2bf3ec29b4",
-  "changedAt": "2026-12-23T07:40+08:00",
+  "hash": "397c1fb3a0129ae211776585212c6f1d83a211e209143da53ef0fd47be353bcc",
+  "changedAt": "2026-12-26T07:18+08:00",
   "event": "luermen-fireworks-2027"
  },
  "https://northtempleschedule.blogspot.com/": {
@@ -20,13 +20,13 @@
   "event": "pingtung-cifeng-290-2026"
  },
  "https://n.yam.com/Article/20261201162166": {
-  "hash": "58bbd19fb212710b2235315afa46318d33b9d54686f6bdc2a635d3027648bca2",
-  "changedAt": "2026-12-26T03:53+08:00",
+  "hash": "71cdff6191eaf9f23b1cebb915a70d078557264e4fefba485ced6474fe0648ff",
+  "changedAt": "2026-12-26T07:18+08:00",
   "event": "pingtung-cifeng-290-2026"
  },
  "https://news.ltn.com.tw/news/life/breakingnews/5655540": {
-  "hash": "da14b2a0198eb2a4e500d4441c928806bbecda80b4556848d320f331e82aac49",
-  "changedAt": "2026-12-26T03:53+08:00",
+  "hash": "4dbbdfe6494863867f431197b95fc21b2a38db098e3652cc1063dbb19dbcf4e8",
+  "changedAt": "2026-12-26T07:18+08:00",
   "event": "baishatun-donggang-2026"
  },
  "https://ctinews.com/news/items/4OaZ6QyNa6": {
@@ -45,8 +45,8 @@
   "event": "xiluo-bliever-vibes-2026"
  },
  "https://www.ctwant.com/article/512703/": {
-  "hash": "6afbc5ac38e836d98bc9d381b2c52396b35e163cd158a5436b1c8e42526af027",
-  "changedAt": "2026-12-26T03:53+08:00",
+  "hash": "16e68522bc0a315c5358ca10acccf9666b898a6e04490c4d741a86352cf1c6aa",
+  "changedAt": "2026-12-26T07:18+08:00",
   "event": "xiluo-bliever-vibes-2026"
  },
  "https://www.baishatunmazu.org.tw/gps/live-map.php?activity_code=donggang_2026_zanjing&lang=zh&date=2026-12-25": {
@@ -55,18 +55,23 @@
   "event": "baishatun-donggang-2026"
  },
  "https://www.ettoday.net/news/20261224/3293830.htm": {
-  "hash": "7e44e1682f0adcbd2e7632aed6e082f036c9cbe08ab9691e2c3da95ff5cbf821",
-  "changedAt": "2026-12-26T03:53+08:00",
+  "hash": "9a85a5c61210f11b26b2b41dd28103446c84b3db13d7f8572b74d4e5ae10f8a6",
+  "changedAt": "2026-12-26T07:18+08:00",
   "event": "xiaoliuqiu-beigang-2026"
  },
  "https://news.ltn.com.tw/news/life/breakingnews/5682277": {
-  "hash": "fc43e5f742cdef36293e032d6c7ff7e75bf60040f66d8b33883cf5fceb027311",
-  "changedAt": "2026-12-26T03:53+08:00",
+  "hash": "bad9118a71b1ca6215674970f804b58f5b0a6470329a42ac1f7db9fdc9bc2ebb",
+  "changedAt": "2026-12-26T07:18+08:00",
   "event": "baishatun-donggang-2026"
  },
  "https://www.baishatunmazu.org.tw/gps/live-map.php?activity_code=donggang_2026_zanjing&lang=zh&date=2026-12-27": {
   "hash": "e5298cca2118cd5ad4aa6a77222e9773aa6adfd1c584b70d71b4da9d5640397d",
   "changedAt": "2026-12-25T21:54+08:00",
   "event": "baishatun-pingtung-2026"
+ },
+ "https://old.lungshan.org.tw/Activity/1160111/index.php": {
+  "hash": "bce095e7ba78a6faf5f26bd2d4d9e74fbea125bfa42e328a936b567ad082bb2f",
+  "changedAt": "",
+  "event": "lungshan-huguo-2027"
  }
 }
