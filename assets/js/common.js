@@ -233,6 +233,7 @@
   }
   // 自動擷取的公告：標明來源和「以原文為準」
   function annSrc(a) {
+    if (a && !a.auto && /^https:\/\//.test(a.url || "")) return ` <a class="ann-src" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.linkText || "（看原文 ›）")}</a>`;
     if (!a || !a.auto) return "";
     return ` <a class="ann-src" href="${esc(a.url || "#")}" target="_blank" rel="noopener">（自動擷取自${esc(a.source || "官方來源")}，以原文為準 ›）</a>`;
   }
