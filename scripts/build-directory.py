@@ -48,6 +48,7 @@ def page(title, desc, body, canonical):
   <main class="wrap">{body}</main>
   <footer><p>資料來源：內政部全國宗教資訊系統（寺廟登記），每月更新；更新日期 {escape(str(D.get("updatedAt", "")))}。</p>
   <p><a href="../index.html">回全台地圖</a>・<a href="index.html">全部縣市</a></p></footer>
+  <script defer src="../assets/js/stats.js"></script>
 </body>
 </html>
 """
