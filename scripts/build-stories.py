@@ -114,6 +114,7 @@ for i, s in enumerate(S):
   </main>
 {FOOT}
 {SAY}
+  <script defer src="../assets/js/stats.js"></script>
 </body>
 </html>
 """
@@ -142,6 +143,7 @@ idx = head("廟宇故事・鄉土小教室", f'{len(S)} 間臺灣代表性廟宇
       <div class="btn-row"><a class="btn" href="../index.html">🛕 找附近的廟</a><a class="btn ghost" href="../guide.html">🙏 拜拜指南</a></div></section>
   </main>
 {FOOT}
+  <script defer src="../assets/js/stats.js"></script>
 </body>
 </html>
 """

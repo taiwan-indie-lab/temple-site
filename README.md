@@ -41,6 +41,7 @@ data/festivals.json   全台民俗慶典（交通部觀光署公開資料，scri
 data/events.json      活動資料（廟、時間、停駕點、供餐/廁所、交管、liveCsv 當天公告試算表）
 data/announcements.json  公告（可由 Google 試算表自動產生）
 assets/js/config.js   網站設定（網址、地圖、試算表網址）
+assets/js/stats.js    訪客統計（Cloudflare Web Analytics）：代碼填在這裡，留空就不統計
 assets/vendor/        MapLibre 地圖、QR 產生器（已內建，不靠外部 CDN）
 scripts/sync-sheet.mjs   把各場活動的公告試算表備份進 data/announcements.json
 .github/workflows/    每 3 天更新公告與慶典、活動前每小時檢查官方來源、每月更新寺廟名冊（refresh-temples.yml）
@@ -118,6 +119,7 @@ docs/營運手冊.md       日常操作：新增活動、當天發公告、活�
 - 地圖：[MapLibre GL JS](https://maplibre.org/)（BSD）＋ [OpenFreeMap](https://openfreemap.org/) 底圖（© OpenStreetMap 貢獻者）
 - 地形：AWS Terrain Tiles（Mapzen Terrarium）
 - QR：qrcode-generator（MIT）
+- 訪客統計：Cloudflare Web Analytics（代碼在 assets/js/stats.js）
 
 ## 寺廟資料
 
